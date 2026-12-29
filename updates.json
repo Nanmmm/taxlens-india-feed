@@ -1,0 +1,2839 @@
+{
+  "schemaVersion": 1,
+  "contentHash": "575617f6870fe7b3",
+  "lastSyncedAt": "2026-12-29T03:02:06.173Z",
+  "totalUpdates": 62,
+  "totalCases": 80,
+  "sources": [
+    {
+      "name": "TaxGuru Income Tax",
+      "ok": true,
+      "status": "OK (75 items)",
+      "addedUpdates": 2,
+      "addedCases": 65
+    },
+    {
+      "name": "Google News — CBDT Notifications & Circulars",
+      "ok": true,
+      "status": "OK (100 items)",
+      "addedUpdates": 44,
+      "addedCases": 13
+    },
+    {
+      "name": "Google News — SC / HC / ITAT Judgments",
+      "ok": false,
+      "status": "HTTP 429",
+      "addedUpdates": 0,
+      "addedCases": 0
+    },
+    {
+      "name": "CBDT Official Circulars RSS (best-effort)",
+      "ok": false,
+      "status": "HTTP 403",
+      "addedUpdates": 0,
+      "addedCases": 0
+    },
+    {
+      "name": "CBDT Official Notifications RSS (best-effort)",
+      "ok": false,
+      "status": "HTTP 403",
+      "addedUpdates": 0,
+      "addedCases": 0
+    }
+  ],
+  "updates": [
+    {
+      "id": "ru-ec1d6ae942",
+      "date": "2026-12-28",
+      "ref": "Notification No. 5/2026",
+      "gazette": "TaxGuru Income Tax",
+      "cat": "rules",
+      "act": "2025",
+      "title": "CBDT Notifies Form 167 Filing Procedure for Crypto-Asset Service Providers",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Notification No. 5/2026 prescribes crypto-asset reporting, ITDREIN registration, Form 167 filing, correction and data security procedures. The post CBDT Notifies Form 167 Filing Procedure for Crypto-Asset Service Providers appeared first on TaxGuru .",
+      "detail": "CBDT Notification No. 5/2026 prescribes crypto-asset reporting, ITDREIN registration, Form 167 filing, correction and data security procedures. The post CBDT Notifies Form 167 Filing Procedure for Crypto-Asset Service Providers appeared first on TaxGuru .",
+      "pts": [
+        "Forms mentioned: Form 167"
+      ],
+      "secs": [
+        "509"
+      ],
+      "forms": [
+        "Form 167"
+      ],
+      "url": "https://taxguru.in/income-tax/cbdt-notifies-form-167-filing-procedure-crypto-asset-service-providers.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-70bef23883",
+      "date": "2026-12-28",
+      "ref": "Notification No. 4/2026",
+      "gazette": "TaxGuru Income Tax",
+      "cat": "rules",
+      "act": "2025",
+      "title": "CBDT Notifies Form 166 Filing Procedure for Reporting Financial Institutions",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Notification No. 4/2026 prescribes Form 166 filing, ITDREIN registration, correction statements and continuation of Form 61B for earlier years. The post CBDT Notifies Form 166 Filing Procedure for Reporting Financial Institutions appeared first on TaxG…",
+      "detail": "CBDT Notification No. 4/2026 prescribes Form 166 filing, ITDREIN registration, correction statements and continuation of Form 61B for earlier years. The post CBDT Notifies Form 166 Filing Procedure for Reporting Financial Institutions appeared first on TaxG…",
+      "pts": [
+        "Forms mentioned: Form 166, Form 61B"
+      ],
+      "secs": [
+        "508"
+      ],
+      "forms": [
+        "Form 166",
+        "Form 61B"
+      ],
+      "url": "https://taxguru.in/income-tax/cbdt-notifies-form-166-filing-procedure-reporting-financial-institutions.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-cd434fc380",
+      "date": "2026-12-25",
+      "ref": "Via TaxCorp AI",
+      "gazette": "TaxCorp AI",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Notifies Tax Exemption for Gujarat Water Supply and Sewerage Board for Tax Years 2026-27 to 2030-31 - TaxCorp AI",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Notifies Tax Exemption for Gujarat Water Supply and Sewerage Board for Tax Years 2026-27 to 2030-31 - TaxCorp AI",
+      "detail": "Live regulatory update fetched from TaxCorp AI. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWWhqb3pNeUhQMl9ZQWpEMmxDS0NRNTdyellBampGY29JUnpNRTJkRTJIbXVGNV8xdkdFbkJ3eVhHaW91Zy1UaGFzcENreGh4dW9lRmlncnFqZ2xhM2FGU0hUOWowTFgyaGRYT2xJNmpNaE9EU2p0eFZoSUpyRk0ta0d6ZHVBM2F6UlJoNlhDdlZjRW8yaFZ6M2taS3F2T0R0cDlGRXA0SjFrd3hKNWc?oc=5",
+      "source": "TaxCorp AI",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-38fe29a1fb",
+      "date": "2026-12-21",
+      "ref": "Via Nasscom",
+      "gazette": "Nasscom",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT notifies rules and forms for availing Data Centre tax exemption - Nasscom",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT notifies rules and forms for availing Data Centre tax exemption - Nasscom",
+      "detail": "Live regulatory update fetched from Nasscom. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHZKVVBBemUtVlY0eTZua0pndGpkY2Zqa0dBd245OVJoalg3aWw1ekg2M25hQUtVbUI3WExSTzhNbjNzamptc2RIV0dDOC1kRTlYZFdxUEVJUzJVTXZXaFdnbjM1dTRSZzROSjFJc2xJck1pZDYycXR6MFlXejdOTU5nbTZqYXFuLTdrNW1tNkdMSmdmYU4wY1JuQ3pYUWlfUEZNR25MTno1ZEg1d2N1ZmpGSTB3SVdTY3Bv?oc=5",
+      "source": "Nasscom",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-28169909d6",
+      "date": "2026-12-15",
+      "ref": "Via NDTV Profit",
+      "gazette": "NDTV Profit",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Unearths Rs 16,398 Crore Unaccounted Income",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Unearths Rs 16,398 Crore Unaccounted Income",
+      "detail": "Live regulatory update fetched from NDTV Profit. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVEtWTFdtaFc4RWM1Z3d5RU91VEFyZDMwb1puekJrTUJ6TlNTT2pPdTQ4bDEyUGJrRFIxcTlJZEFfdFNJZ1BWazhHOXk5RGFJcFZvWlhOcTVDUXdSOUdBN2ZDbkx1ZEZxOEhSMUwxME02QlJYb2xOMnIwWEtEUjRuOE04dzN1WjBibnVqYkZWOFVpOFNrOW9Bcw?oc=5",
+      "source": "NDTV Profit",
+      "autoSynced": true
+    },
+    {
+      "id": "n167",
+      "date": "2026-12-14",
+      "ref": "Notification No. 167/2026",
+      "gazette": "G.S.R. 1064(E)",
+      "cat": "rules",
+      "act": "2025",
+      "title": "Income-tax (Twelfth Amendment) Rules, 2026: Foreign Cos. & Data Centres",
+      "eff": "Date of Gazette publication",
+      "sum": "Inserts Rules 281C & 281D and notifies Forms 173C & 173D for annual reporting under Schedule IV.",
+      "detail": "Exercising powers under section 533 read with Schedule IV of the Income-tax Act, 2025, CBDT mandates Form 173C (foreign companies claiming Schedule IV Sl. 13C exemption) and Form 173D (specified data centres under Schedule IV Note 3(c)(ii)).",
+      "pts": [
+        "Rule 281C / Form 173C: Foreign companies (Sch. IV Sl. 13C).",
+        "Rule 281D / Form 173D: Specified data centres (Sch. IV Note 3(c)(ii))."
+      ],
+      "secs": [
+        "11",
+        "Schedule IV"
+      ],
+      "forms": [
+        "Form 173C",
+        "Form 173D"
+      ],
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    {
+      "id": "ru-1c746a1062",
+      "date": "2026-12-12",
+      "ref": "Via A2Z Taxcorp LLP",
+      "gazette": "A2Z Taxcorp LLP",
+      "cat": "notification",
+      "act": "2025",
+      "title": "PPF, Sukanya Samriddhi: CBDT to share PAN, income details with DEA; What it means for investors",
+      "eff": "Per official notification/circular",
+      "sum": "PPF, Sukanya Samriddhi: CBDT to share PAN, income details with DEA; What it means for investors",
+      "detail": "Live regulatory update fetched from A2Z Taxcorp LLP. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTmpMLVJNMHYxNkFKdVl2VFhxblJVRGRGbjFFcllxWk0ycEFGY2RhM1AxR0dOMzliWVU4RXhMVjhGRDNXY1ZEVkRTUlppZnZmRXdQb3NUQmE0eVU3d05ua25NYmxxbFNTR2hJY0NubWh1V0xGTjNyNG1XblBCTEJabERHbWk1NVctV24wNlQzT1RHSDNwb1hNU0c4Qjk0MzNfMkEwQ2NtLUxsQnNSXzBmQlJUOEpRdw?oc=5",
+      "source": "A2Z Taxcorp LLP",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-5228e79d0b",
+      "date": "2026-12-11",
+      "ref": "Via A2Z Taxcorp LLP",
+      "gazette": "A2Z Taxcorp LLP",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Simplifies Reporting Requirements for New Development Bank to Claim Income-tax Exemption under Schedule VII",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Simplifies Reporting Requirements for New Development Bank to Claim Income-tax Exemption under Schedule VII",
+      "detail": "Live regulatory update fetched from A2Z Taxcorp LLP. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeXdPNEF1R0hRUTRZRklpbmdHV1NLcS0teDMzVVluNE93RlZud2drYndaVWhIWjdsSGVQSENlNlp2SnlzQXNDUjRPakpSbTRLU3JnNS16amxwM1djemFVeVdndnJDYlJPaWF6TXZQOHpmODl6Sm1UNEY1TW00YUF4TEV0YncyTGNHenBKZU1IRG8zZkU2a01iSnlDNFFUUmFqb0lsNWdtejRVTDJWVWdEMlpfNXZoT3puOUNUX0tZSFVySEd2SmRVYkhEYThVeTdKT3c?oc=5",
+      "source": "A2Z Taxcorp LLP",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-be6c3f4b68",
+      "date": "2026-12-11",
+      "ref": "Via Livemint",
+      "gazette": "Livemint",
+      "cat": "notification",
+      "act": "2025",
+      "title": "PPF, Sukanya accounts: What income data of investors will CBDT share with DEA and why is govt reviewing it?",
+      "eff": "Per official notification/circular",
+      "sum": "PPF, Sukanya accounts: What income data of investors will CBDT share with DEA and why is govt reviewing it?",
+      "detail": "Live regulatory update fetched from Livemint. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUHZweDBqSXJ6bVNKbGVwMHJWU1VQTmllZTdjNUtwUkFYRDNqdGdXMW5BTlQ3YW9MdE5hREVIbjlJQVNKeTI1QzRnQWlkR3dvRndVeGg2YU43dWpOcThRN3RFd3FSbUFBOWdDVDZ5VlJSRy1aSUdVVmRkWEJnT1RqeHppZnJmQXp3bzRoQ3lVdXd2eHJGX1A3dHY4bVliSXNsTUpFN0ZCMDhoaWY0T2FzTFRhZlEyZDBUUEtrd0VEZzRZSTBIOGZ2YzE5QmdaWnIweWdZUW84ZjdhTzB5LTlueWlHaFM4MjJGVFI4WWdRWkNDM1B2NndzWVlJd2dQOGVZeUHSAYcCQVVfeXFMTmhGT19UYUlKOU5jMTNSdFJoZG1uczY5b2tlZlpiTm1qN2RXNDhKYlR6R1U4cUNKMm9RS01ONVRzVnFyX0NwYU9rY3I1Q2dXR0R3R29fbUQ1bjRkdXZSNEw4SUVIanp3Vm9uS1YwaTJKOEg2YTJwb1FGdWJzSFpVSlcyOWsxLVhHemJlOW5HdDhSYlBhMUo1MzJSQzc2RXNSRldRZDBTenJQMnY1Q2otWExGZndtTmFoZUdTbHhDa2p3Nms0UmZWSVdKb0I3UHJtTGQ5dlJ5a0FkTmJ6Y2FVaTRQRURyQjlIeTZDX3NpLUd6NV9JU1d1cW5OLU9PMUZtcFB2eXM0OFE?oc=5",
+      "source": "Livemint",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-7c1f7e374e",
+      "date": "2026-12-10",
+      "ref": "Via A2Z Taxcorp LLP",
+      "gazette": "A2Z Taxcorp LLP",
+      "cat": "notification",
+      "act": "2025",
+      "title": "Centre Rescinds Notification Giving Effect to India–Montenegro Double Taxation Avoidance Agreement (DTAA)",
+      "eff": "Per official notification/circular",
+      "sum": "Centre Rescinds Notification Giving Effect to India–Montenegro Double Taxation Avoidance Agreement (DTAA)",
+      "detail": "Live regulatory update fetched from A2Z Taxcorp LLP. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNklkVlduYUNrZklfa2VYZjJKb1Vxc2NOSzIwTnh6THVKYk9sdUU1Q1pHSVFwWlNEVW9ydm56UTQ4SFFaVUhaQUh3dG5hcEVhM01FVXY5dTJnb29OTDJWbzZnQWExWGpROHdOb3JMV1loVkt5VFhyOHhTZktTNWZ3WXFfRFRMMzNFMWh0Z1F0bmxFdzMtRHB2d3ZaamM5MkRhcHZGcnNBcU1LQnBhTDJRV281T2FzVDRHMFd2ZWJzZUxlNER0NXc?oc=5",
+      "source": "A2Z Taxcorp LLP",
+      "autoSynced": true
+    },
+    {
+      "id": "n166",
+      "date": "2026-12-09",
+      "ref": "Notification No. 166/2026",
+      "gazette": "G.S.R. 1046(E)",
+      "cat": "notification",
+      "act": "2025",
+      "title": "Corrigendum to Form No. 180A (New Development Bank Filing)",
+      "eff": "Immediate",
+      "sum": "Substitutes Sl. No. 9 in Part B of Form No. 180A with \"Total interest paid/credited during the year in India:\".",
+      "detail": "Technical corrigendum to Notif. 155/2026 (Rule 288A) clarifying NDB annual reporting covers India-sourced interest only.",
+      "pts": [
+        "Clarifies Part B Sl. No. 9 wording in Form 180A."
+      ],
+      "secs": [
+        "11"
+      ],
+      "forms": [
+        "Form 180A"
+      ],
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    {
+      "id": "ru-5e3722e835",
+      "date": "2026-12-09",
+      "ref": "Via Upstox",
+      "gazette": "Upstox",
+      "cat": "notification",
+      "act": "2025",
+      "title": "PPF, Sukanya Samriddhi: CBDT names authority to share aggregate tax data for PANs supplied by DEA - Upstox",
+      "eff": "Per official notification/circular",
+      "sum": "PPF, Sukanya Samriddhi: CBDT names authority to share aggregate tax data for PANs supplied by DEA - Upstox",
+      "detail": "Live regulatory update fetched from Upstox. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSERwNEFkcUdpNGpXNVFEZ1BobVlzSlI0Q3liMkJKWnRqMVAyaDU4LXBTSTlHQ21hQXdpdXMzY1ZfLUpYZllsQ0lKSV9GcGRxV2o4WDJfbEJxNlFqNTlKc1pHZmpvQ2xFSnk4aVZueGI5cFZ2TlZNc09ILXA4YktMdEw5UlVURC04bTBCZjdBV21QcXNsMVRmejFCZExJcWVrUndsRnlQLWkxUkFIcVdPOEJTVkpKcExhbWhTUmZVOWNzdFVEbkVhVVpteWRFT3pwVkRWQjFvUHlNQmZhWGFDWXBxb0dxVjlrMDRCTXJmX1h3SjhZdGl6MHF3OVg?oc=5",
+      "source": "Upstox",
+      "autoSynced": true
+    },
+    {
+      "id": "n165",
+      "date": "2026-12-08",
+      "ref": "Notification No. 165/2026",
+      "gazette": "S.O. 6663(E)",
+      "cat": "notification",
+      "act": "both",
+      "title": "Rescission of India–Montenegro DTAA Notification (S.O. 96(E) of 2009)",
+      "eff": "Gazette publication",
+      "sum": "Rescinds 2009 India–Montenegro DTAA notification u/s 90 of 1961 Act prospectively; prior actions saved.",
+      "detail": "Rescinds Notification No. 4/2009 [S.O. 96(E)] without affecting anything done or omitted prior to rescission.",
+      "pts": [
+        "Prospective rescission; legacy assessments unaffected."
+      ],
+      "secs": [
+        "90",
+        "159"
+      ],
+      "forms": [
+        "Form 10F"
+      ],
+      "url": "https://icai.org/post/7242"
+    },
+    {
+      "id": "ru-cd90663706",
+      "date": "2026-12-07",
+      "ref": "Via SAG Infotech Official Tax Blog",
+      "gazette": "SAG Infotech Official Tax Blog",
+      "cat": "rules",
+      "act": "2025",
+      "title": "CBDT Notifies 11th Amendment Rules, 2026: Revises Rule 75 & Introduces New Form 41A for DTAA Relief",
+      "eff": "Per official notification/circular",
+      "sum": "SAG Infotech Official Tax Blog",
+      "detail": "SAG Infotech Official Tax Blog",
+      "pts": [
+        "Forms mentioned: Form 41A"
+      ],
+      "secs": [],
+      "forms": [
+        "Form 41A"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNU9sZlJGSGRBanctdl8tQ1ZZVV9GeDVqU0lDMTJMN29tLWRWdkhHc05BZFJTRjJqSTllWHYtNDZxRDl3UkJOTVdOWnlZSDBCcHg0Y2NHbHAyWndnWHRHU0hnbXA4TDdmeXlLVGR6ZEFSY1hWUDI3bXhJNER4a2phS1BLYXZnbFRMMkx1dk9DdEprQTZjT1dLdjJZRGNHVXdSSlQ3QWFfYzdQelI1aTJzUTVTQzQ2Z0E?oc=5",
+      "source": "SAG Infotech Official Tax Blog",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-bcdc682fc0",
+      "date": "2026-12-05",
+      "ref": "Via TaxGuru",
+      "gazette": "TaxGuru",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Notification 161/2026 Strengthens India–Mauritius DTAA Grandfathering Protection",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Notification 161/2026 Strengthens India–Mauritius DTAA Grandfathering Protection",
+      "detail": "Live regulatory update fetched from TaxGuru. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTE53c2ZIRkx3aEY0ZG5GRXVnaGJhX085ckZhZjJOcjhraVJZTE9QT3B5TEMxUm12VzI2bkZQak53Xy1iRGJPU0xmWEF5TjhEZHZXdlJOMDBNcE12S0YzNHFvQXZvVzZMQjhZWTVQX2FBaThxYTdibGpxZmVBQU9JbUptZ3RSWk41UEJBMzF5Yk1zT0hXaElsTUNaS28zRnk5Zzl4ZUEzRFp5TmRsaHIzYXJGeUR6MEZjcDlRUg?oc=5",
+      "source": "TaxGuru",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-6c780e14c3",
+      "date": "2026-12-05",
+      "ref": "Via Livemint",
+      "gazette": "Livemint",
+      "cat": "notification",
+      "act": "1961",
+      "title": "Know Income tax DTAA rules as CBDT extends new tax residency checks to pending assessments for AY 2026–27, earlier years",
+      "eff": "Per official notification/circular",
+      "sum": "Know Income tax DTAA rules as CBDT extends new tax residency checks to pending assessments for AY 2026–27, earlier years",
+      "detail": "Live regulatory update fetched from Livemint. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOV2J2ZmVIV1pyT0t5TmU2eU9BcksycjcxaHAxSFJrTEJoT216ZVp6LThxQ0tPVjljUThlM29fWHlSaHlnZlZpczVLSm45eVpoaFZNUzE0RS0xSUhLRG5lQlZYM2ZNWk5DSk9XcEUxVWZ3d1luVjlENWtGMmNMZXZRXy1EV0dwMnJVRUREQl9WaTk1U3BqYnhDQkRBSTNTcDlpRThIaVo0cGpyMlBINDNaZTRTVjY1WldrNDBVQ21LeFVCLUdLaWM0YUxhbFVibko2eDJWZHpvVkRGTEZNUmpQYlNPY05HRU5CZUxMUWFXckNHVXota1RjcGRDTEdmRU1tVC1wTG5sVm5qVmx4NjF1ZUlVRFpqQdIBmwJBVV95cUxQNHhDb0dWVDFpVDJkXzcwOG95Nm50S1lsMTdmclBrMTZBWGd5U1NZZU43d05VVzFjLXNweUgwS0lSQm5zRjNpOHMzSVgwcDdGNWdtbFR4Z2tvcGY1WDFYTEQ1N3RpRFdpS2dFVlkyN281NHRKNm84eVRXTmFVM0RjVWltV0lxN1YtWjZaaFNGYUZtSWIxOUVUTUxQbXp1X1NfOXNIbzRfcWVJRmZDTmZwakoyRmZzVDV3bWM1TzV4Wk5vd3hUbDBuS3BHSHYyMk9LUUJjLVZhSVpjSFhjTzFZSjVnbnVHVU1KeWdjalJvbnc3R3NwaUZkQkJQcEtxc1Z2MHZ6cUFDbDFsUldRNU1iUVVCX0lyRng4VjFB?oc=5",
+      "source": "Livemint",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-a545930d49",
+      "date": "2026-12-05",
+      "ref": "Via A2Z Taxcorp LLP",
+      "gazette": "A2Z Taxcorp LLP",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Enables Income-tax Data Sharing for Review of PPF and Sukanya Samriddhi Accounts and Identification of Eligible Welfare Scheme Beneficiaries",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Enables Income-tax Data Sharing for Review of PPF and Sukanya Samriddhi Accounts and Identification of Eligible Welfare Scheme Beneficiaries",
+      "detail": "Live regulatory update fetched from A2Z Taxcorp LLP. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNW1XZmx5YWhwYy1NNGVUa18wX2xNV0ZZOVJUQ3dPbllwd0w2Nko0OGVfM1JnbWpGLUdHX0FNSVVjM2tPZktZemRsR0NyNGhteFZiUFR3ZEg1NnFnN2xycVp2R1k5dmNFVlVhS3BEQUw5aVJyRVVBckxZYko4MGNOMmV2Rzg3dTZHLVkzYkdWbW11Tmg0M0tSRkRhakZoS3k2bDdPazN5dHNvbkVuNkZ3WUFWcV8wMVR0cF9qQ2txanJXTjVtQmZ3T2loMWN4Si03TGZUWHpuT25kQk1UNGFTRE9aajJDR0hwR2hteE1jM3FTZk1yX01hRnhWX2NPQQ?oc=5",
+      "source": "A2Z Taxcorp LLP",
+      "autoSynced": true
+    },
+    {
+      "id": "n162",
+      "date": "2026-12-04",
+      "ref": "Notification No. 162/2026",
+      "gazette": "S.O. 6584(E)",
+      "cat": "order",
+      "act": "both",
+      "title": "Removal of Difficulties (2nd) Order: Rule 75 Extended to 1961 Act",
+      "eff": "AY 2026-27 & earlier",
+      "sum": "Extends Rule 75 residence verification (Rules 2026) to legacy section 90 DTAA claims.",
+      "detail": "Eliminates divergence between ongoing 1961 Act assessments and the 2025 Act documentation framework.",
+      "pts": [
+        "Bridges Rule 75 onto Sec. 90 claims."
+      ],
+      "secs": [
+        "90",
+        "159"
+      ],
+      "forms": [
+        "Form 41",
+        "Form 41A",
+        "Form 10F"
+      ],
+      "url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-162-2026-pdf"
+    },
+    {
+      "id": "n161",
+      "date": "2026-12-04",
+      "ref": "Notification No. 161/2026",
+      "gazette": "G.S.R. 1032(E)",
+      "cat": "rules",
+      "act": "2025",
+      "title": "Revised Rule 75 & Forms 41 / 41A for Non-Resident DTAA Relief",
+      "eff": "Gazette publication",
+      "sum": "Substitutes Rule 75 replacing Form 10F with Form 41A (pre-Apr 2017 investments) and Form 41 (post-Apr 2017).",
+      "detail": "Requires certified proof of investment date where grandfathering applies; supports partial electronic pre-filling.",
+      "pts": [
+        "Form 41A: pre-1 Apr 2017 transfers.",
+        "Form 41: post-1 Apr 2017 & other income."
+      ],
+      "secs": [
+        "159",
+        "90"
+      ],
+      "forms": [
+        "Form 41",
+        "Form 41A"
+      ],
+      "url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-161-2026-1-pdf"
+    },
+    {
+      "id": "ru-0587ea98c0",
+      "date": "2026-12-04",
+      "ref": "Via A2Z Taxcorp LLP",
+      "gazette": "A2Z Taxcorp LLP",
+      "cat": "notification",
+      "act": "1961",
+      "title": "CBDT Notifies Uniform Tax Residency Verification Mechanism for DTAA Benefits under the Income-tax Act, 1961",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Notifies Uniform Tax Residency Verification Mechanism for DTAA Benefits under the Income-tax Act, 1961",
+      "detail": "Live regulatory update fetched from A2Z Taxcorp LLP. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZDJwS0tUX2pnMk15aW5ZeEw5UlVjZmxZLXNMXzZZaE80cm1hRGNjVmZmNjdhbmphTWNjaXlQeU9ucF85T0J1bFpJMl9odHo5VFduQVhDRTc5bUdFODV5bmtfUTRWT01iQlpqT2ZYUGR6bk0tUkNoaWtMR0RubEtSN01faXZwR0VXczVPS0FoaHlrWHpHOHhtbDZWTEQ0cmRpWjRHQ0l0X2hrcjhFejZ5N2ZET1B1QlZwSnZLRmxlbmtLTTNnM19Land3?oc=5",
+      "source": "A2Z Taxcorp LLP",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-41593d2d78",
+      "date": "2026-12-04",
+      "ref": "Via A2Z Taxcorp LLP",
+      "gazette": "A2Z Taxcorp LLP",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Notifies Revised Framework for Claiming Double Taxation Relief under Tax Treaties; Strengthens Tax Residency Verification and Enhances Certainty for Foreign Investors",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Notifies Revised Framework for Claiming Double Taxation Relief under Tax Treaties; Strengthens Tax Residency Verification and Enhances Certainty for Foreign Investors",
+      "detail": "Live regulatory update fetched from A2Z Taxcorp LLP. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQU0s2aGtTY1FHeGpUaTdMaTlhbW9TNUtiQ1llMk9XWlNFY3VxWEpreTV2OUFweDRLTVdkMWpTb3ozNmk1SFFVTVVHMEItRzB0TjQ0WTMtMFJYNHNKM0VOMmtmdXdpZUszSVNDUzRYTHRSbFFWZkp3VmJKT1M0N2hsS1hyNjM5TGxRLUdpTGpCb3M2SlZKa2FVTjEyZURLR2pqTWJDRFE5dFdEY011UWM3ZlduS3U3T0ZkNUFzb2VQSzJXMjRKYks3MElZNjlaYzdyWEpJTnQ3cTdCejVCUDJCWGdPVEg3NDZONTVBMlZMM0RSODZfUl9sMVY4SmNpR0Y3NzdhVDQ3bGJqZXA3X1JSZVRWaklVZmQ4UUZET0M5SQ?oc=5",
+      "source": "A2Z Taxcorp LLP",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-6da676e78b",
+      "date": "2026-12-03",
+      "ref": "Via SAG Infotech Official Tax Blog",
+      "gazette": "SAG Infotech Official Tax Blog",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Grants Income Tax Exemption to Statue of Unity Authority Effective from TY 2026-27",
+      "eff": "Per official notification/circular",
+      "sum": "SAG Infotech Official Tax Blog",
+      "detail": "SAG Infotech Official Tax Blog",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMVNsRmZQRlhudnlrekR2b0NyVkxkQjhpZ0dBZ3JGSzRPXzIxeWo0Q01WVWR1WThsMUJsaFQyTHpLQUhjNVJieV9STTlKNV95ajBXbWlpcXpKOHdWUF9vaGNJZ0RHcXR3TEtfZG5nblUxbmJDVzRGZzFiS3BlRndudHdWLWthVXVfbHVlazZQaDByUFBPU3hUeHVYVnhFNHc?oc=5",
+      "source": "SAG Infotech Official Tax Blog",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-5d86fb3173",
+      "date": "2026-12-03",
+      "ref": "Via A2Z Taxcorp LLP",
+      "gazette": "A2Z Taxcorp LLP",
+      "cat": "notification",
+      "act": "both",
+      "title": "CBDT Notifies Income Tax Exemption for Statue of Unity Area Development and Tourism Governance Authority under Both the Income-tax Acts, 1961 and 2025",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Notifies Income Tax Exemption for Statue of Unity Area Development and Tourism Governance Authority under Both the Income-tax Acts, 1961 and 2025",
+      "detail": "Live regulatory update fetched from A2Z Taxcorp LLP. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZFdLSi1kYllJRjNGcF9Tb0NYTkM2ZG5qYjBvY2xGWllBT2xPS3ROYTNvVWpFclRwLXk5emZEWUVUV2I3Z3ZzcUo5cUhjMHV0LVA2bGRscXFadlRIY25XUzNCY2QwV2hyR3ZLd0EtRHRJNWxNNFU0Q1dMZmRyRDhOOXFybWZoaWtVWkdXRE9zc3NfRm1OVUZLUlo4Q2hlWGNmY0hYZEw2YTN3UF8teTZKTkYwVU1hZUdQWVUzWVRvVkVvNnJTbXRFMUU4eUE1WXNYM1hGY212RzRuT3RRa2Jic1ZTMXlJZzdJMm9ybU9CbkNOczBMQUFDdFY0UDNvRmNJalFB?oc=5",
+      "source": "A2Z Taxcorp LLP",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-a8c8c34718",
+      "date": "2026-12-03",
+      "ref": "Via A2Z Taxcorp LLP",
+      "gazette": "A2Z Taxcorp LLP",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT grants approval to M/s Scitech Centre, Mumbai, for Scientific Research under Section 45(3)(b) of the Income-tax Act, 2025",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT grants approval to M/s Scitech Centre, Mumbai, for Scientific Research under Section 45(3)(b) of the Income-tax Act, 2025",
+      "detail": "Live regulatory update fetched from A2Z Taxcorp LLP. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [
+        "45"
+      ],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSzQzNEhPQThVejdWT3hNckF1ZDYxLU1MQy1Wc0oxLThVcHM4NFVZUzlCcF9HSDJxVHZnci1XbmdIVUY0LThFckNrU0h6bE1IME8xbUtQUUZqZjNDc2dkaUNOeF9zVkRQemZkTzlSR085eFpzM3BBLU5hSDZFN3gtUUlvbnFCN0VyX0NwbkVaZVZTOUo5QUI1Q1hzZERDUFNqZDVNSF9zbG9oS2Vna2UwV040XzBwZzhtR1hLbGNCYnh6TjJMbC0teHN2MFdKNVJDME00cEhvQ0NnNGM?oc=5",
+      "source": "A2Z Taxcorp LLP",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-74ead93894",
+      "date": "2026-12-03",
+      "ref": "Via Livemint",
+      "gazette": "Livemint",
+      "cat": "notification",
+      "act": "2025",
+      "title": "Invest in REITs or InvITs? CBDT’s new TDS exemption could mean more money in your account- Check eligibility",
+      "eff": "Per official notification/circular",
+      "sum": "Invest in REITs or InvITs? CBDT’s new TDS exemption could mean more money in your account- Check eligibility",
+      "detail": "Live regulatory update fetched from Livemint. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdHZKb2FFYU9FZnYzOWRTTk9DZDlQSGpqMHFmZWdKaW9yYjhzd0prMUhCcXNwTHlBbWRYbXRIbWpHSERqaDUxa0ozTlowVkNBaldyN0xlT0ZjeGRYZERabW04MDgzelJqUVcwdWNKR2FId0k5TmNmalFZc1VKY3RhYkdnZ0Vqd3lyNHlQSDN4aHp4MEVNZlJzMlNOck94dGVOSktyeGVkUHhoZDVzTE9UaFRWem9tejZDSF9SZThncVdEUVQ1d3Uzel9JdXhueTVfbkRfRi03TmdqN3p2STN3OG1OUnVrcXFDUUh3atIB8gFBVV95cUxNUWtnTnNqV1Rsdm5INy1WeXB2Mk9xM1lWcTZvQWwyTlFnaUliSGRGQy12SjVhYkZRRXo3akdsTFVCbVd2RmJQRVhlVjl2WnptdFVQdTkyQ3BIZU8zVXhDcm9vaEZWLWxKMXZHZmFvRjZreWFnMWR0ZTBMMEtJd1FsR1lvaERtNDgyUmV5THlqdTdSaEpORnBOMElsaUZHbWZVbVBDZXRBYU9UREthRjJTR0tkZHJoQl9aaEl4TTV5U0tocEkxc2pyYkhmN0tkLTUzWEFhcW5vTVV4QnFwNUFkcWZRd3pmM0ZjUW4tbzVxWFBSdw?oc=5",
+      "source": "Livemint",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-3e0d959bdb",
+      "date": "2026-12-01",
+      "ref": "Via TaxGuru",
+      "gazette": "TaxGuru",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Notifies No TDS on Eligible Business Trust Dividend Income for Tax Year 2026-27",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Notifies No TDS on Eligible Business Trust Dividend Income for Tax Year 2026-27",
+      "detail": "Live regulatory update fetched from TaxGuru. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNmhfaGgxdDNwLVdhZGxvY2NlQ084YzRmc0w0R29VRWZlaGJ6TVV0Q01hTEtpUXBVMUVYWmNHRDZXTndXakNWVXpuaG1jQjg2dDBoQ1VnZXN1MjJiUDZBNVBCaXkyNDZTTGpVLTd6eFhEMDcyUy1pSVo1cHZVdjY3SVN0UEU1dU5GcGZZYndBcnRja1VXQ2E4c0dTZnVTNFYzT0hzYmpYTnBKemRzR0NqZTJB?oc=5",
+      "source": "TaxGuru",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-8db6399c06",
+      "date": "2026-12-01",
+      "ref": "Via Livemint",
+      "gazette": "Livemint",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT announces TDS relief on REIT, InvIT dividends: Who benefits and how will it impact post-tax returns for investors?",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT announces TDS relief on REIT, InvIT dividends: Who benefits and how will it impact post-tax returns for investors?",
+      "detail": "Live regulatory update fetched from Livemint. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNTHZMWTNoV2xNM00zWmFiSHdzOUlBVGRwcjNmZUkyY0Fici16d216d3c1X2tRd2RVbUxkVG45U3k3QmdFVDZ1dFFQSW1iaDJ6QkphOVd4UXVtLWtlQ3NIcWhNSGtTbzI1SDRMMGZ5a3c1MjlfbmNXVHEzMVR3UFRUeF9IdTZ0emVSOVBCQUZDQmZSdGo2MDUzLU11d0toLXFJS1hlTUJ0WWRjSTRnXzVHVjJMUm5CdGFMeWJoVlRjdmg4LV9ENHVEek93YTl2MllhbWt5NmxRbHFaeHlLbmstRTBTa1VJRmhveHB5QzR4Z3JJWlFCVTlkWDk4bjktUXF1WkxrQ2luZ3UwZU05WlpzTjB30gGXAkFVX3lxTE1wTHJuOTVYWGVZcG1vYmVUNWtPZjlYYS1ybmJnTXlyOERaa05zdXJmdmhmMTBWXzRuZlFxUkJoQ1dUX04zYWVfM08wWFhlNU5KVW1kZjBLbUdvN2VucDlEQTZmN05tTXlzVmRTT3IwTW9jRENlUHpGNkwwQlU5SVRrcjdPNjR3cFNKMzVfUy1xc3c2WEg5NG1ra0ZXY2Nma2FKcktzOVVVbUdMdm0zMGVBQm5UcjM5ZGNZTUdFcTVUUGNuS1gzN2lCTEFyX21DY1dmWEhFa2N0T0cwSlpRQkJBVnczTGlrSTEwWXU4ek5fMnlYMEVmSWlKemhPd0tvcFlPdlIyVXpDWFZZTXZuU1czcWxEM2U2UQ?oc=5",
+      "source": "Livemint",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-b82929441a",
+      "date": "2026-12-01",
+      "ref": "Via A2Z Taxcorp LLP",
+      "gazette": "A2Z Taxcorp LLP",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Notifies Non-Deduction of TDS on Dividend Income Distributed by Business Trusts to Unit Holders under Section 393(1) of the Income-tax Act, 2025",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Notifies Non-Deduction of TDS on Dividend Income Distributed by Business Trusts to Unit Holders under Section 393(1) of the Income-tax Act, 2025",
+      "detail": "Live regulatory update fetched from A2Z Taxcorp LLP. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [
+        "393"
+      ],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOXBvcV9mNzNURnNqUy1NT29sVXFkYlAzSnE4clZwWmdtX3lzWEljUE9VZkh1Z2Z1SUhUQUM1TzhjcTA1TFZqMm8tVF9NcEU4TTRKdmdpbDhac1ZwLVQ1MkpaTUl1R3VOcnpRSVYzbnQxRDd1WF9GNmppTU8wUkF5OUljZVl1azFxS19KTU8zNUkxR1ZxNkZEZTRZSmZOWlkxUFlEelhCczh6eVlLN3FsZm9lbWhJeWVOdG5lVk1Ob21fNU5nQUk3aUFFd1ZKdDRuSTAwMEs2ejJzcGVFNTZxZVYyZlVMWnhkbnU4TTVrM1UyOEVTOGY4azNVWVFvOTA?oc=5",
+      "source": "A2Z Taxcorp LLP",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-052d23c009",
+      "date": "2026-12-01",
+      "ref": "Via CNBC TV18",
+      "gazette": "CNBC TV18",
+      "cat": "notification",
+      "act": "2025",
+      "title": "TDS waiver on REIT, InvIT income: Which investors qualify under new CBDT notification - CNBC TV18",
+      "eff": "Per official notification/circular",
+      "sum": "TDS waiver on REIT, InvIT income: Which investors qualify under new CBDT notification - CNBC TV18",
+      "detail": "Live regulatory update fetched from CNBC TV18. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ3Y0X3ZvUkdSTlhvNjZsYWVJcG9BSTR5M2JoMWtvYUtHTVpaUDdNbFR6eUs3cmc5ZVRPZ2RMcUlEOFQyTjdJUkhsVFozTVZYcDNiaWdOU0paZGk0SkpwYWhZdE9Dd1FUalkxeGJodHdmYndZaFBuc3pTd25oOENNay1kSVA3YVZPMEh1cUdZLVY4eUFrMzl0a0NBaTlqX2tVSG1FbmMzN3pkY0k5N0FLQVBNQmVWVHJNSFRRWFpOUllGZTF60gHKAUFVX3lxTE12clRLdHlFQ09jS25YVVdjZUFsY0FLOHA4WThiQmpPS0FnU3hVVXdjVE1XRFR3SnAwZ1puOE9oNWFkZmdwOGVvQ1FtdWxYdmtkOVNxbHNyeEtveHZJWlRPVE9ueFlSeGxGUHpoZWdZTmoxa053V1ZNM2Y2TUdHanlRc3c3SkpfUkp5MjFmYThibFE4MFN0eFQxSGZZNmk5U3JBUkNDYmFBM3NxM3kydVNkZUpuYjJITHQxZjh0cmJqbFNpYnNxT0N4WWc?oc=5",
+      "source": "CNBC TV18",
+      "autoSynced": true
+    },
+    {
+      "id": "n157",
+      "date": "2026-11-30",
+      "ref": "Notification No. 157/2026",
+      "gazette": "CBDT Notification",
+      "cat": "notification",
+      "act": "2025",
+      "title": "Zero TDS on SPV Dividends to Business Trust Unit Holders",
+      "eff": "TY 2026-27",
+      "sum": "No TDS u/s 393(1) Sl. 4(ii) on REIT/InvIT SPV dividends where SPV opted for Sec. 200 (22% regime).",
+      "detail": "Eliminates withholding drag on qualifying pass-through dividends for Tax Year 2026-27.",
+      "pts": [
+        "SPV must opt u/s 200 (ex-115BAA)."
+      ],
+      "secs": [
+        "393"
+      ],
+      "forms": [
+        "Form 16 / 16A"
+      ],
+      "url": "https://icai.org/post/7242"
+    },
+    {
+      "id": "n156",
+      "date": "2026-11-30",
+      "ref": "Notification No. 156/2026",
+      "gazette": "CBDT Notification",
+      "cat": "rules",
+      "act": "2025",
+      "title": "Rule 281B & Form 173B for Non-Resident Schedule IV Filings",
+      "eff": "Gazette publication",
+      "sum": "Prescribes annual electronic information return Form 173B under Schedule IV [Table: Sl. No. 13B].",
+      "detail": "Companion reporting rule inserted in Income-tax Rules, 2026.",
+      "pts": [
+        "Adds Rule 281B & Form 173B."
+      ],
+      "secs": [
+        "11"
+      ],
+      "forms": [
+        "Form 173B"
+      ],
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    {
+      "id": "n155",
+      "date": "2026-11-27",
+      "ref": "Notification No. 155/2026",
+      "gazette": "9th Amendment Rules",
+      "cat": "rules",
+      "act": "2025",
+      "title": "Rule 288A & Form 180A for New Development Bank (NDB)",
+      "eff": "Gazette publication",
+      "sum": "Mandates annual electronic Form 180A for NDB Schedule VII Sl. 49 exemption.",
+      "detail": "Refined by Corrigendum Notif. 166/2026 dated 9 Dec 2026.",
+      "pts": [
+        "Requires interest paid/credited disclosures."
+      ],
+      "secs": [
+        "11"
+      ],
+      "forms": [
+        "Form 180A"
+      ],
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    {
+      "id": "ru-097557c4da",
+      "date": "2026-11-27",
+      "ref": "Via SAG Infotech Official Tax Blog",
+      "gazette": "SAG Infotech Official Tax Blog",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Grants Tax Exemption to Regional Air Connectivity Fund Trust for FY 2025-26 to FY 2029-30",
+      "eff": "Per official notification/circular",
+      "sum": "SAG Infotech Official Tax Blog",
+      "detail": "SAG Infotech Official Tax Blog",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZjhRS2Q4Q2EzMjVxX2t6WVRySC02dHdpSzEtaUMwNlJNcDJESEpyT3VkNk16LVBxZDU3V25VOFdQMkhQS05tV0xsM2JISXg1ZDJiV0I2RTMwcHNSSWJnX2x4VGYwaEYzZFB6MlFRTHBxdHQwVDMycWhBdzhwNEU0cGxtTXY4QWprelFMazV2Y1Q2RXZHQ3c5OUowbHdBRmRiZ2ZwVkg5eUh1TVhsVWlmQVpkM1BmZFE?oc=5",
+      "source": "SAG Infotech Official Tax Blog",
+      "autoSynced": true
+    },
+    {
+      "id": "n153",
+      "date": "2026-11-25",
+      "ref": "Notification No. 153/2026",
+      "gazette": "Removal of Difficulties",
+      "cat": "order",
+      "act": "1961",
+      "title": "Transfer Pricing Tolerance Range: 1% / 3% (AY 2026-27)",
+      "eff": "AY 2026-27",
+      "sum": "Retains ALP variation tolerance at 1% (wholesale trading) and 3% (all other cases) u/s 92C(2).",
+      "detail": "Transaction price deemed arm's length if within notified tolerance band.",
+      "pts": [
+        "1% wholesale; 3% other transactions."
+      ],
+      "secs": [
+        "536"
+      ],
+      "forms": [
+        "Form 3CEB"
+      ],
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    {
+      "id": "ru-6377efa49a",
+      "date": "2026-11-17",
+      "ref": "Via A2Z Taxcorp LLP",
+      "gazette": "A2Z Taxcorp LLP",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Grants Income Tax Exemption to Joint Plant Committee on Specified Income for Tax Year 2026–27",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Grants Income Tax Exemption to Joint Plant Committee on Specified Income for Tax Year 2026–27",
+      "detail": "Live regulatory update fetched from A2Z Taxcorp LLP. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDZQMHlKR1RXaFJ0VksxSkg0T0ZDZ0xNa19hUE9ORC1CY1VrZVpwcm40VVpyclpUbHc5Qk9VaDB4VTZZeGNwS1Z6Zk1yMEZfVFhLV1VrNmFsSFp5SEZ0c21NSkVNOHZtaXh0LUNfTF80cUhZaUd0bkRmcDhGcm9wMEI2LWM3eG9nN1puSWZ6M2gzOVp2eHQzU1NZd2tWMmlBbTlacGFMR3FPUXE4YU96b0tnSjdGaVZrcFJnMmZHYw?oc=5",
+      "source": "A2Z Taxcorp LLP",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-7ce319cd70",
+      "date": "2026-11-17",
+      "ref": "Via A2Z Taxcorp LLP",
+      "gazette": "A2Z Taxcorp LLP",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Grants Retrospective Income Tax Exemption to Joint Plant Committee for Four Financial Years from 2022–23 to 2025–26",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Grants Retrospective Income Tax Exemption to Joint Plant Committee for Four Financial Years from 2022–23 to 2025–26",
+      "detail": "Live regulatory update fetched from A2Z Taxcorp LLP. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcm82bm9leDB3ejRaMlZQSHp3TEFyMjNIZklBcU9HdjNya1VNWDNfZkNhNWE0TF9PR0JscXVuV3pJSVFqQ0xWZ0ZQa1VEVHdjR25lVW5sYjI2c25iQ0JkcW5kYWUxWnU1eDJIOGZfMUdXNmlGYi16NFVaazRSdmVxeWcwVW1mWlc1QWVJMWI5WmRSRFFockFESW82Rk9Ha1RtNVJSXzdrT3phNWVQU0gyc1BCdnQ1QUNNZDI0amE3dDlVUElQakRwcmtKWk5UQk5xSWNYUnpIcjQwdWZj?oc=5",
+      "source": "A2Z Taxcorp LLP",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-438b7b9cb3",
+      "date": "2026-11-09",
+      "ref": "Via India Briefing",
+      "gazette": "India Briefing",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Prescribes New Tax and Reporting Requirements for NPO Mergers in India - India Briefing",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Prescribes New Tax and Reporting Requirements for NPO Mergers in India - India Briefing",
+      "detail": "Live regulatory update fetched from India Briefing. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTWFqeDBHV1N1enFCTk5tME5CMGxmWjBWTmN4bjNoV1JZalZkMnVpN01Vb21mdXNqM0lfMFd0SDR5UHVNN284UjJEempSTDBxMXE3MUxEaGJXUHFIeUhUM0pLZVZmLUF6MGp2ZXRvQ0ttajBLQjlqMFpSOXhtcEMwZkRwWUJXMkx2UVE?oc=5",
+      "source": "India Briefing",
+      "autoSynced": true
+    },
+    {
+      "id": "n141",
+      "date": "2026-11-04",
+      "ref": "Notification No. 141/2026",
+      "gazette": "CBDT Notification",
+      "cat": "notification",
+      "act": "2025",
+      "title": "Zero TDS on Dividends Between IFSC Aircraft Leasing Units",
+      "eff": "01 Apr 2026",
+      "sum": "Waives TDS u/s 393(1) Sl. 7 on inter-IFSC aircraft-leasing unit dividends on Form 1(N).",
+      "detail": "Effective retrospectively from commencement of Tax Year 2026-27.",
+      "pts": [
+        "Requires Form 1(N) declaration."
+      ],
+      "secs": [
+        "393"
+      ],
+      "forms": [
+        "Form 1(N)"
+      ],
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    {
+      "id": "ru-7da576dad8",
+      "date": "2026-10-31",
+      "ref": "Via CAclubindia",
+      "gazette": "CAclubindia",
+      "cat": "rules",
+      "act": "2025",
+      "title": "CBDT Notifies New Rules for Merger of Registered Non-Profit Organisations Under Income Tax Rules 2026",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Notifies New Rules for Merger of Registered Non-Profit Organisations Under Income Tax Rules 2026",
+      "detail": "Live regulatory update fetched from CAclubindia. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [
+        "Form 112A"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY0NmYVZzYy1pWXU1WVVnRFNUbnhZUS1IcnNSNjBOdWY5eFd6bGpveVM0WEs4TG5iUUNfVmRwRGJDTVh3ZDBwMmJubWN4TUtkOVluS25HQkNkUFhlWW1rT2lkWnphVnVMUHAteUJtdml0MW51ckxoaXkyT1dScE02Y056eXNCeFRRR2VnMEVESS1KV2tFNHhRRld1Y2RyOGlhaVlnd1hIckYzWVZncWNlM1BhdlpaVjAyMjRLbk9EOTZJWUFESjdqYU9VU2JlRjd6M0FEX3VMOUduWElm?oc=5",
+      "source": "CAclubindia",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-fea2909555",
+      "date": "2026-10-30",
+      "ref": "Via Legal 500",
+      "gazette": "Legal 500",
+      "cat": "notification",
+      "act": "both",
+      "title": "Income Tax Return Form 3 Notified By CBDT For AY 2025-26 - Legal 500",
+      "eff": "Per official notification/circular",
+      "sum": "Income Tax Return Form 3 Notified By CBDT For AY 2025-26 - Legal 500",
+      "detail": "Live regulatory update fetched from Legal 500. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [
+        "Forms mentioned: Form 3"
+      ],
+      "secs": [],
+      "forms": [
+        "Form 3"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMlhFenNPSVI4Vjd3Z19CVVYwZjI4T0E4UFpIcWluWHptQjl6V0plS0owYzEtWTlUdDlXVWtad3pPQ1BndHJqZ3NOOVBRYkJYLTh2TW1YUnRCc2NDb09FdVZrLW9WZnE1T3Qxa0s4V19RQWxLM3ZfOGR3WER1UEpEU1hlZzB5M2phTjlpUnJNNGVHWTVIaVF1MDdxV1NhUi1rRXgtMnk5TQ?oc=5",
+      "source": "Legal 500",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-3a64738e8c",
+      "date": "2026-10-21",
+      "ref": "Via A2Z Taxcorp LLP",
+      "gazette": "A2Z Taxcorp LLP",
+      "cat": "notification",
+      "act": "1961",
+      "title": "BIG RELIEF FOR AUDIT CASES: CBDT grants 21 additional days — Tax Audit Report can now be furnished by 21st October, 2026 and the corresponding ITR by 21st November, 2026 for AY 2026-27",
+      "eff": "Per official notification/circular",
+      "sum": "BIG RELIEF FOR AUDIT CASES: CBDT grants 21 additional days — Tax Audit Report can now be furnished by 21st October, 2026 and the corresponding ITR by 21st November, 2026 for AY 2026-27",
+      "detail": "Live regulatory update fetched from A2Z Taxcorp LLP. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQSkI4dlR6di1NVzlUaDNzNmRMTjBnbXZUN2V4SHV5dFNmLUE3S1dRWUM4REdTc01IaGY5Tnd1NV84VUR2dVVBdVpnMER0RXd2Ul9YREdmX1A2MTlYNm04Sjh0U0p1b0g5NFZPcnVHbmdFNUEtbTd4alNyS3ZTR0l5bV9PakZqaG9ROHR3T09PR1dpUmRDRlI1WHZtUzNWS3JkdUNrTU1mOTRVRUtmQ2t6b3ptVHJkT1hYbDNjUlB3ekt1U0dvUDI2eVpPZVRvbEl6elFRdVBPRFYxX214QmhBVHRUZmNUS085cVgzaEdyXzFTZkFrQ2tGREJxR1gyWjJzb1BGck9jeUt3eDQ0YjZwbEZvTGJla21OdlVaMWxMNlZpQzNMU0R6eWstdw?oc=5",
+      "source": "A2Z Taxcorp LLP",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-1f4a16e436",
+      "date": "2026-10-20",
+      "ref": "Via Business Standard",
+      "gazette": "Business Standard",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT notifies new form for tax exemption claims on govt securities",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT notifies new form for tax exemption claims on govt securities",
+      "detail": "Live regulatory update fetched from Business Standard. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [
+        "Form 173A"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeEwteUhHdnNNYWJDbkxhaV9OWElyRzkwTHRiNXNrSGhicVhvenV4UHRTcEgxZ1hiRWRydTc5RFY0SHU0dFIxelNtUlhVRi1ubDY4Q3lBUU1za0NNV1dCR0huOG0ycnAxZ2k0VTRIdVlvNENQaUZ3OGVCaGI5YTN4RWhpYWstSXh0dGpicG1YNFpvajZQRWVDN01jNzZMcHlyTGc3MmV4R21pWWsycGRnaFFxdXhMZGFzRnhaR1JwSV9QTmZVR3lKRG5EcFZJZ9IB0wFBVV95cUxOa2FqLTU3SER6UHBHVVBnMUpYckVScWhlRmJyWUh2WlZWVUplNGc3WVZMZElDeVVlTHdnRnFvOFp4bEJKQ1NhRkVhMDVEWWFydjlUNkJjQ1U3S3NQSkt1a1lBMXNLdGI5VndxT1JRS0RieHd1M1RaeEw5Wk1BbFpxNWh5ajFZNWdJREg2RHptYml5blJvYWRuenFrVzN4Y05ZOW8yNFBzUkxXbW5yaFFRRFJQVkJJbXJCZjZfNTdtNC10SU41REtUR0NOYzJHU1pMRzRF?oc=5",
+      "source": "Business Standard",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-72beb9e79b",
+      "date": "2026-10-19",
+      "ref": "Via TaxGuru",
+      "gazette": "TaxGuru",
+      "cat": "circular",
+      "act": "2025",
+      "title": "Share Trading Income: Capital Gains vs Business Income Under CBDT Circular 6/2016",
+      "eff": "Per official notification/circular",
+      "sum": "Share Trading Income: Capital Gains vs Business Income Under CBDT Circular 6/2016",
+      "detail": "Live regulatory update fetched from TaxGuru. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVFlTHVjY2dfbGRYc3hPV2VPMDR0aEEzbWZLTzh4MExQZHpNdFRPMU1qT24xWUlwd2JqeTZGQ1o3WVdoQlNaX1RxT1BWLXhoQks1bVcxSzFrLTR1NGdBRW9qbVdsSGV1OUlfd0RlR3RLaG9keE5BX2dMOUoxVWpZeU5lM2NMMkxENUZKd05zU1MzZFFKRlNtUjhoakk3ZVZPQ0xWUjZwVHhiUQ?oc=5",
+      "source": "TaxGuru",
+      "autoSynced": true
+    },
+    {
+      "id": "n135",
+      "date": "2026-10-13",
+      "ref": "Notification No. 135/2026",
+      "gazette": "CBDT Protocol",
+      "cat": "notification",
+      "act": "both",
+      "title": "India–Mauritius DTAA Amending Protocol Notified",
+      "eff": "Per protocol terms",
+      "sum": "Modernizes India–Mauritius treaty anti-abuse provisions; impacts FPIs & holding companies.",
+      "detail": "Review alongside GAAR and revised Rule 75 Forms 41/41A.",
+      "pts": [
+        "Updates double taxation anti-abuse framework."
+      ],
+      "secs": [
+        "159",
+        "90"
+      ],
+      "forms": [
+        "Form 41",
+        "Form 41A"
+      ],
+      "url": "https://icai.org/post/7242"
+    },
+    {
+      "id": "ru-f175d1b0a7",
+      "date": "2026-10-09",
+      "ref": "Via India Briefing",
+      "gazette": "India Briefing",
+      "cat": "rules",
+      "act": "2025",
+      "title": "What Is Form 161 Under the Income Tax Rules 2026? CBDT Revises Penalty Waiver Application - India Briefing",
+      "eff": "Per official notification/circular",
+      "sum": "What Is Form 161 Under the Income Tax Rules 2026? CBDT Revises Penalty Waiver Application - India Briefing",
+      "detail": "Live regulatory update fetched from India Briefing. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [
+        "Forms mentioned: Form 161"
+      ],
+      "secs": [
+        "440"
+      ],
+      "forms": [
+        "Form 161"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUmNObjdiaEVVNVBaak5EajhTdW4xRVlzcjlnSFZTeTVxQURidElEakhkVkJPcWRvUi1uZjZuZ3BOQlJjOXYzeWZodEU1d0NiNFRXQjhHUHVqSTI1dDZWWVhSTEF4bEhlbmZoNXFsaldCLWREQXoyV1dVNnBPdXhzSmM4S3o1eEptS1hxeDkyd0ZJdw?oc=5",
+      "source": "India Briefing",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-f2beaa8188",
+      "date": "2026-10-03",
+      "ref": "Via Live Law",
+      "gazette": "Live Law",
+      "cat": "rules",
+      "act": "2025",
+      "title": "No More Arrest For Tax Recovery: What CBDT's Amendment To Rule 225 Really Changes - Live Law",
+      "eff": "Per official notification/circular",
+      "sum": "No More Arrest For Tax Recovery: What CBDT's Amendment To Rule 225 Really Changes - Live Law",
+      "detail": "Live regulatory update fetched from Live Law. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3JtRGhweWxkZnFLMWtKMF9KdmxRVmxvV3E5MHI0SWd0ZG03aVBwbTl5bjlXQjRFYUxTYWx2NDZYX01hbG41dE9zWFJxZ3RNX3BFdWo4dVZYWVYtSXI1aG14NkFPNDlLbnZxeDNjUi05N2xIMFBnUFNkV1ozSzRSVDBBb2NTeVFXOFNGUDFIVGwtRExnUGI1TVJONm9VZktWcHfSAacBQVVfeXFMTXdKbUVVZ0djaUlueEd3aktmNDF6YnVVLWtLMEtqaFR6SnFEZ2hJTWF2RmlzMk4xM2MxcWdzS0RCZlBxYTZ0RVlZUzl4MUxwRHFzZjJzNGVmZzBBVkdENHRZaDFOM19xWXlZRFpsdWFCZnBHWllMbWtQMW5XVVJsT3VaamJIcFZuSE44QTFsTWp2eS1XSVBINU9CNHNLSFMtUzVQdWFkcE0?oc=5",
+      "source": "Live Law",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-a48ae73b6d",
+      "date": "2026-10-01",
+      "ref": "Via CAclubindia",
+      "gazette": "CAclubindia",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Revises Administrative Subordination of Income Tax (Appeals) Authorities under IT Act 2025",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Revises Administrative Subordination of Income Tax (Appeals) Authorities under IT Act 2025",
+      "detail": "Live regulatory update fetched from CAclubindia. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNTlfYkVNYThXWG82RHN3SnFrcktqUF9BWk1EenEyeWx5YUZrc0QzeU5sc3pvaUl0OHhhX3pOVTB0ZzE0VS00bGFPU2VkQ3F6MlFXN2R4cnlXNHdXMm1Xdm00QlJxVF9ya2ZoRnR5SXE3dnF0dzR3YzZ4bld6Ukc0ZjRjRU01UGwydW1pamNBNjZZUTdqcXJ4RGxic2JZV2c1aHNNT3ctUHd1eF9BQ3E5T2RDNVVhTDNLY2lUVXVTQ0ZnR1NoODZGaVhWYTJJMXgwQnc?oc=5",
+      "source": "CAclubindia",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-651dc1b72d",
+      "date": "2026-09-30",
+      "ref": "Via TaxGuru",
+      "gazette": "TaxGuru",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Revises Appellate Income Tax Authority Hierarchy under Section 238",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Revises Appellate Income Tax Authority Hierarchy under Section 238",
+      "detail": "Live regulatory update fetched from TaxGuru. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [
+        "238"
+      ],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHNqSzVHMUdoYjdkYllmVTNGS1A1UXd3SEZlSmtPS3YyLW9jM0tIQ1JBcTZDSE5nM2VQSnhRUzdTNFBmZFpMUHp6MDFwMVNZRHIxWmJ1LUNabHNTeDNtOWd4UWlzVXZDTlQ4SVM5dEJfcy1MVVE3VFFQdUJ0ZVpZZkUzV3ozcHRQeXBFeE1DT25jcW5wcG9zVGx3VWl5T2RfSXc?oc=5",
+      "source": "TaxGuru",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-6f77f9d694",
+      "date": "2026-09-29",
+      "ref": "Via News On AIR",
+      "gazette": "News On AIR",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT extends I-T return filing deadline for audit cases to November 21 - News On AIR",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT extends I-T return filing deadline for audit cases to November 21 - News On AIR",
+      "detail": "Live regulatory update fetched from News On AIR. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDVyLWVDazFNMHc2SFlHM3FJbTV0UldVdElfQUhuT1Nnb1h1c08zYy10aUpEV3BpRUd0ZzR1XzRtMEd1NFNjTXA2V09sQmxuVV9KbHhXUzdVZlBuVEd5bXFrMlQtVmxFbWFPTTllRFRKT2dDX0VqUHVpRmJ1WFpBZ2ZtRk9sZ3JrVVV0NWxHMnBzekx2ZGYxSGNHNG8?oc=5",
+      "source": "News On AIR",
+      "autoSynced": true
+    },
+    {
+      "id": "c07",
+      "date": "2026-09-28",
+      "ref": "Circular No. 07/2026",
+      "gazette": "Order u/s 119",
+      "cat": "circular",
+      "act": "1961",
+      "title": "Extension of Tax Audit & ITR Deadlines (AY 2026-27)",
+      "eff": "AY 2026-27 Audit",
+      "sum": "Extended tax audit & return filing due dates for audit cases transitioning under 1961 Act.",
+      "detail": "Administrative relief under section 119 for AY 2026-27.",
+      "pts": [
+        "Covers ITR-3/5/6 & Form 3CD."
+      ],
+      "secs": [
+        "139",
+        "63",
+        "263"
+      ],
+      "forms": [
+        "Form 3CD",
+        "ITR-1 to ITR-7"
+      ],
+      "url": "https://icai.org/post/7242"
+    },
+    {
+      "id": "ru-4ac7ba25f0",
+      "date": "2026-09-28",
+      "ref": "Via TaxGuru",
+      "gazette": "TaxGuru",
+      "cat": "notification",
+      "act": "1961",
+      "title": "CBDT Extends AY 2026-27 Tax Audit Date to 21 October 2026",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Extends AY 2026-27 Tax Audit Date to 21 October 2026",
+      "detail": "Live regulatory update fetched from TaxGuru. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWUhHaC1oakhEdldoYUE1czJvMXBULVUxSlZoelNkUDJ4REtGQWhtdWQxRWRYMUx1b3lpWmhGazlYOXNiUmlhZ2xVRXAyODkzRWhSV18yTlpScmJORXg4RTF5bFIzbzViM1hvNXlFVVNPdEpfM0M2dmNBZTNidmlGOGIxdTJxWEtoSk9HcndUZW1Qc3c?oc=5",
+      "source": "TaxGuru",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-e59529f241",
+      "date": "2026-09-23",
+      "ref": "Via Legal 500",
+      "gazette": "Legal 500",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Issues Fresh Guidelines For Handling Applications For Condonation Of Delay Under Section 119(2)(b) For Refunds And Loss Claims - Legal 500",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Issues Fresh Guidelines For Handling Applications For Condonation Of Delay Under Section 119(2)(b) For Refunds And Loss Claims - Legal 500",
+      "detail": "Live regulatory update fetched from Legal 500. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [
+        "119"
+      ],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPOXVfR1B3LUFtU0hHMlVoaDh5YmZhSlRNZG1FT2dKdDB5U21fWGVnNlpEeDFRX2dfbk1ER1JMcE1rZ3JXMG05d2xWY1BtZzQ2SUFObDE0QkplTkxfdUhVbS1MdEhycmVQUU1OaU1XWE04bV9FRkFvTWc0RXhBTW5FSzZ4WUh3TG1yc0tNUXNTbV9TUXJjQmR5anJYbUQzRXphVkZHSVZJUklISkJuRTlPNkl4YUdWMlRrUFBQeWdiZFNKYk54VkNvcG9JQTkwcDlyWmZ3clNzdUFwVl91X1Q4Yi1DLWpHQ3B6dWEwNDJyTkhyLUpGQVcyR3hZWjY5c1pOVHdLRGxR?oc=5",
+      "source": "Legal 500",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-4e2993c37e",
+      "date": "2026-09-23",
+      "ref": "Notification No. 120/2026",
+      "gazette": "SAG Infotech Official Tax Blog",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Notification No. 120/2026 Amends Registration Forms, Extends Deadline to March 31, 2027",
+      "eff": "Per official notification/circular",
+      "sum": "SAG Infotech Official Tax Blog",
+      "detail": "SAG Infotech Official Tax Blog",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVlkMWhnV05uVWtNU3BQUDdsUDMxRS1EX3BRVG5yT2thR0FneGI1OFhiNUl4WmdTbHlVUEUtTzRxU19lb2NHMTNWVE5YYnZSTVdwa2ZIUm9vbU5zQmhsQ0RUdTRiS2szeVA5U3lwcS1yUjRyVHltazZiaF8xSm9RN1VlTWlSR3U2bjNSMGxlQnBjUGpzb3NTVmtid09BSmFvcUlWbXFYYWlacXRTTU9pV0w1VDV1Zw?oc=5",
+      "source": "SAG Infotech Official Tax Blog",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-7b46c550b7",
+      "date": "2026-09-23",
+      "ref": "Via SAG Infotech Official Tax Blog",
+      "gazette": "SAG Infotech Official Tax Blog",
+      "cat": "rules",
+      "act": "2025",
+      "title": "CBDT Introduces New TDS Reporting Norms for Property Transactions Through Form 141",
+      "eff": "Per official notification/circular",
+      "sum": "SAG Infotech Official Tax Blog",
+      "detail": "SAG Infotech Official Tax Blog",
+      "pts": [
+        "Forms mentioned: Form 141"
+      ],
+      "secs": [],
+      "forms": [
+        "Form 141"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSk1qTTVVYm42M0ZhdjNSaFlabEJiQ1hubUJ1ZnVvbWxmSm5fdlhLT0FpVlJSMXhIenRnNzh5Ym13U3dIb3ZVT2NYU0NQek1OVFhEdGZ4ZGR5cF9yVlFRejI4aFdDQU02SGlKZk9FdkY0WlVHRG1aTmxJRGZXTnl6ZjlBLXo4Yk1rRC1QcnozcFdIZFktRkhGUUhQUVFqLVBz?oc=5",
+      "source": "SAG Infotech Official Tax Blog",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-d4d37eeb56",
+      "date": "2026-09-22",
+      "ref": "Via Legal 500",
+      "gazette": "Legal 500",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Clarifies The Applicability Of GAAR Grandfathering On Income From Transfer Of Investments Acquired Prior To 1 April 2017 - Legal 500",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Clarifies The Applicability Of GAAR Grandfathering On Income From Transfer Of Investments Acquired Prior To 1 April 2017 - Legal 500",
+      "detail": "Live regulatory update fetched from Legal 500. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaE95MTV5MlNweWdrS0pYOUFQUnRxR0hMSTkxdkNGZUh2eUNuMTl2LVNFWkpXQV9RZUZPUWFuTDZDbDY1WkNBVzdTLW5TeENJTUtleWRfNVZDTnZmRXhVVUttSVZiemVGNkE1RkFiUXc4MlNCVjlWckFySXh0NnhWV2JCX3YycXdmR0NqVTRlU3p3VW5lQjhpT01BRXUzVFQ5cmxMT0RxUEFUU1RtRlNZOVQxcGdVczExRmVNU242Y1JPalRTTmpFQ1JoeXNfZkRiTVl4U05odnAyVWxIZWdkYV9panlMNFY3cUh4RkxqSFMxTnBBYXI0Mnl1YUZlN2dPdDg0?oc=5",
+      "source": "Legal 500",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-5bedb283fc",
+      "date": "2026-09-19",
+      "ref": "Via LawBeat",
+      "gazette": "LawBeat",
+      "cat": "rules",
+      "act": "2025",
+      "title": "CBDT Amends Rule 225: No More Arrest For Tax Recovery; Focus Shifts To Property Attachment - LawBeat",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT Amends Rule 225: No More Arrest For Tax Recovery; Focus Shifts To Property Attachment - LawBeat",
+      "detail": "Live regulatory update fetched from LawBeat. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZk1ST2VoWk84bnd5OC1TcWtsc295dkh5SnYycVVRNGZ5ZnlGUDROTDNiSG9VSDN2THZGdDM4X0tVVjlnZmllbUR3TlVYUWlkbDU2Mlg5NG1INmI3cDF2ZlBCd0Q5blFmVjZxb09FSy05aXNsQVRMZmo5bmg3RWNYQlhZRk0zakVRU1pHNUN4Y05rTjk5N0lHZ2VUb3FaS25IZDJEMmpwYi03UlZTR0lkWnZjRHpqbmJYZmEtZU54bDhnZUNwMGfSAcsBQVVfeXFMTm5zMW5nSklNYk5WV0h3MVZ2UDlDZGRDcjNINmtVTzFscTI4akRrNmQ4M1JxLWdBX0pQWGd4RFdMWUdIVXRrRWtnTHpvbGlUalJsWmNoWDZtYUNrVlR0YXlrMkluanZyMzV3Z254ek4xck9TUUNLSC1vNWpBREoyQTBhQ3BXbGJaTmdwcXdPbHdfanBRZ203ME5NTjNfWnc0Uy1INmFUU1hZRVJmUFRDTXV5clRKMW1KX01wX2hmSWJEaHhUYmNiWjNuVU0?oc=5",
+      "source": "LawBeat",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-2b375b86d8",
+      "date": "2026-09-15",
+      "ref": "Via SAG Infotech Official Tax Blog",
+      "gazette": "SAG Infotech Official Tax Blog",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Notifies IIT Roorkee as Scientific Research Institution Under Section 45 of Income-tax Act, 2025",
+      "eff": "Per official notification/circular",
+      "sum": "SAG Infotech Official Tax Blog",
+      "detail": "SAG Infotech Official Tax Blog",
+      "pts": [],
+      "secs": [
+        "45"
+      ],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdjdPR0RUMjVpc0Y4cmtOQlNIQTdnaDgzOUltTElNSHpPaXJBcG1EZkZST1IzY1lER3FmeE53SFMtdzIzSE9PYUxfWUJrWnFvM0xQMngwVUgtQzhCUzZ6ellBMldSZ3FySXlRNEZHeXhyc1I3TUZfcng3Ql9kWmtUSjJGMnFlN2V0WnFXOXVnNmFPdV90ZWdYaXlYVTAtemxtN3BJa1BjSi1fOEVaUjVVQ19Jc3RhNTdS?oc=5",
+      "source": "SAG Infotech Official Tax Blog",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-444aef1efc",
+      "date": "2026-09-11",
+      "ref": "Via SAG Infotech Official Tax Blog",
+      "gazette": "SAG Infotech Official Tax Blog",
+      "cat": "notification",
+      "act": "2025",
+      "title": "CBDT Allows Sharing of Income-Tax Data with Andhra Pradesh ITE&C to Identify Eligible Welfare Scheme Beneficiaries",
+      "eff": "Per official notification/circular",
+      "sum": "SAG Infotech Official Tax Blog",
+      "detail": "SAG Infotech Official Tax Blog",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmNqa2N6bTNnWG0yZDhUbU1jZ1JObEp5OTlQajBrTEQ1dnp4WkRWVlNXcXRpLWpFb2tKcU9LLTJubzNyTko2QUttQmRVT0lKZWl3b1hSTUVlZGpRZVNwS3c0WWUyV3hpcE5raXpRamtQVUZhSlJ6SC1tLTY2S2U0ajNVMVAybUtJbFpVc3NQZjFjcnFHREdHWmpFUUx0UURlYk9sbDZSOC1uVW5HdnNfZEg5dk5ZdmpKLVNV?oc=5",
+      "source": "SAG Infotech Official Tax Blog",
+      "autoSynced": true
+    },
+    {
+      "id": "sft26",
+      "date": "2026-09-10",
+      "ref": "Notif. 1/2026 & 2/2026",
+      "gazette": "DGIT (Systems) | Rule 237",
+      "cat": "rules",
+      "act": "2025",
+      "title": "SFT Formats: Depository (SFT-2517) & Mutual Fund (SFT-2518)",
+      "eff": "TY 2026-27",
+      "sum": "Specifies u/s 508(1) technical schemas feeding into Form 168 (replacing AIS).",
+      "detail": "Replaces legacy 285BA formats for depositories & RTAs.",
+      "pts": [
+        "Populates Form 168 from TY 2026-27."
+      ],
+      "secs": [
+        "508",
+        "510"
+      ],
+      "forms": [
+        "SFT-2517",
+        "SFT-2518",
+        "Form 168"
+      ],
+      "url": "https://icai.org/post/7242"
+    },
+    {
+      "id": "n85",
+      "date": "2026-07-15",
+      "ref": "Notification No. 85/2026",
+      "gazette": "CBDT Notification",
+      "cat": "notification",
+      "act": "2025",
+      "title": "Cost Inflation Index (CII) for FY/TY 2026-27 Set at 384",
+      "eff": "TY 2026-27",
+      "sum": "Notifies CII = 384 u/s 72(8)(a) for eligible grandfathered long-term capital gains.",
+      "detail": "Used where resident individuals/HUFs elect 20% with indexation on pre-23 Jul 2024 property.",
+      "pts": [
+        "CII = 384 (old Sec. 48 power → 72(8)(a))."
+      ],
+      "secs": [
+        "72"
+      ],
+      "forms": [
+        "ITR-1 to ITR-7"
+      ],
+      "url": "https://icai.org/post/7242"
+    },
+    {
+      "id": "f536",
+      "date": "2026-07-06",
+      "ref": "F. No. 370149/107/2026-TPL",
+      "gazette": "Transition FAQs",
+      "cat": "guidance",
+      "act": "both",
+      "title": "Official FAQs on Section 536 Transition (Repeals & Savings)",
+      "eff": "01 Apr 2026+",
+      "sum": "Confirms pre-2026 cases stay under 1961 Act, 15-yr MAT/AMT credit carry-forward & Form 168 replacing AIS.",
+      "detail": "Master CBDT Q&A bridging repealed 1961 Act with 2025 Act.",
+      "pts": [
+        "Pre-2026 proceedings stay on 1961 section numbers.",
+        "Form 168 succeeds AIS."
+      ],
+      "secs": [
+        "536",
+        "206",
+        "510"
+      ],
+      "forms": [
+        "Form 168"
+      ],
+      "url": "https://www.incometaxindia.gov.in/documents/81799/11848482/FAQs-on-Interplay-and-Transition.pdf"
+    },
+    {
+      "id": "pr04",
+      "date": "2026-04-01",
+      "ref": "Press Release (01-04-2026)",
+      "gazette": "PIB PRID 2248005",
+      "cat": "press_release",
+      "act": "2025",
+      "title": "Income-tax Act, 2025 Enters Into Force Nationwide",
+      "eff": "01 Apr 2026",
+      "sum": "536 sections, 23 chapters, 16 schedules, single \"Tax Year\", and tabularized drafting.",
+      "detail": "Act No. 30 of 2025 amended by Finance Act 2026. Zero new taxes; cleaner structure.",
+      "pts": [
+        "819 → 536 sections; 47 → 23 chapters."
+      ],
+      "secs": [
+        "3",
+        "536"
+      ],
+      "forms": [],
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248005&reg=48&lang=2"
+    }
+  ],
+  "cases": [
+    {
+      "id": "c-hc-1",
+      "court": "HC",
+      "bench": "Delhi High Court",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Appeals",
+      "title": "Appellate Authorities Can Entertain Fresh Claims Without Revised Return",
+      "parties": "Delhi High Court (Dec 2026)",
+      "secsOld": [
+        "139"
+      ],
+      "secsNew": [
+        "263"
+      ],
+      "holding": "While an AO cannot accept a fresh claim without a revised return (Goetze India), CIT(A) & ITAT retain power to admit bonafide legal claims on merits.",
+      "facts": "Revenue challenged fresh deduction claim raised during appeal.",
+      "takeaway": "Raise overlooked deductions before appellate forums with proof.",
+      "url": "https://taxguru.in/income-tax/appellate-authorities-entertain-fresh-tax-claims-without-revised-return-delhi-hc.html"
+    },
+    {
+      "id": "c-itat-1",
+      "court": "ITAT",
+      "bench": "ITAT Ahmedabad",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Reassessment",
+      "title": "Belated Sec. 151 Sanction Renders Reassessment Void Ab Initio",
+      "parties": "Narendrakumar S. Patel v. ITO",
+      "secsOld": [
+        "148"
+      ],
+      "secsNew": [
+        "280"
+      ],
+      "holding": "Statutory approval granted after limitation expiry invalidates the notice and entire assessment from inception.",
+      "facts": "Timestamp check revealed belated approval.",
+      "takeaway": "Always verify approval DSC date & timestamp.",
+      "url": "https://taxguru.in/income-tax/belated-section-151-sanction-renders-reassessment-void-ab-initio-itat-ahmedabad.html"
+    },
+    {
+      "id": "c-itat-2",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Unexplained Income",
+      "title": "Sec. 69A Addition Solely on Third-Party Excel Sheet Deleted",
+      "parties": "Chander Jeet Pathak v. DCIT",
+      "secsOld": [
+        "10"
+      ],
+      "secsNew": [
+        "536"
+      ],
+      "holding": "Unverified third-party spreadsheet seized elsewhere cannot sustain an addition without independent corroboration.",
+      "facts": "No bank trail or cross-examination offered.",
+      "takeaway": "Challenge dumb-document additions lacking corroboration.",
+      "url": "https://taxguru.in/income-tax/section-69a-addition-based-party-excel-sheet-without-corroboration-deleted-itat-delhi.html"
+    },
+    {
+      "id": "rc-64ea31e551",
+      "court": "ITAT",
+      "bench": "ITAT Bangalore",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Reassessment",
+      "title": "Seven Hearing Notices Without Effective Opportunity: ITAT Bangalore Sets Aside Ex Parte Order",
+      "parties": "ITAT Bangalore",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "ITAT Bangalore remands Rs.21.18 lakh unexplained investment addition to CIT(A) for fresh adjudication on merits and reassessment jurisdiction. The post Seven Hearing Notices Without Effective Opportunity: ITAT Bangalore Sets Aside Ex Parte Order appeared fi…",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/hearing-notices-without-effective-opportunity-itat-bangalore-sets-parte-order.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-d3508fe718",
+      "court": "ITAT",
+      "bench": "ITAT Bangalore",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "DTAA / FTC",
+      "title": "Belated Form 67 Filing Cannot Deny Foreign Tax Credit: ITAT Bangalore",
+      "parties": "ITAT Bangalore",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Belated Form 67 Filing Cannot Deny Foreign Tax Credit: ITAT Bangalore appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/belated-form-67-filing-cannot-deny-foreign-tax-credit-itat-bangalore.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-4bbcce21a2",
+      "court": "ITAT",
+      "bench": "ITAT Bangalore",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "TDS / TCS",
+      "title": "Commission Agent Entitled to Full Section 194Q TDS Credit: ITAT Bangalore",
+      "parties": "ITAT Bangalore",
+      "secsOld": [
+        "194Q"
+      ],
+      "secsNew": [
+        "393"
+      ],
+      "holding": "The post Commission Agent Entitled to Full Section 194Q TDS Credit: ITAT Bangalore appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/commission-agent-entitled-full-section-194q-tds-credit-itat-bangalore.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-bf85d83e1a",
+      "court": "ITAT",
+      "bench": "ITAT Ranchi",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Unexplained Income",
+      "title": "Section 68 Addition of Opening Creditors and Blanket Expense Disallowance Unsustainable: ITAT Ranchi",
+      "parties": "ITAT Ranchi",
+      "secsOld": [
+        "68"
+      ],
+      "secsNew": [
+        "102"
+      ],
+      "holding": "The post Section 68 Addition of Opening Creditors and Blanket Expense Disallowance Unsustainable: ITAT Ranchi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/section-68-addition-opening-creditors-blanket-expense-disallowance-unsustainable-itat-ranchi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-e1f646639b",
+      "court": "ITAT",
+      "bench": "ITAT Bangalore",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Capital Gains",
+      "title": "Section 50C Does Not Bar Indexed Acquisition Cost: ITAT Bangalore",
+      "parties": "ITAT Bangalore",
+      "secsOld": [
+        "50C"
+      ],
+      "secsNew": [],
+      "holding": "The post Section 50C Does Not Bar Indexed Acquisition Cost: ITAT Bangalore appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/section-50c-not-bar-indexed-acquisition-cost-itat-bangalore.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-e8f3ba8eba",
+      "court": "ITAT",
+      "bench": "ITAT Ranchi",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Direct Tax",
+      "title": "Form 26AS Mismatch Alone Cannot Justify Income Addition: ITAT Ranchi",
+      "parties": "ITAT Ranchi",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Form 26AS Mismatch Alone Cannot Justify Income Addition: ITAT Ranchi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/form-26as-mismatch-cannot-justify-income-addition-itat-ranchi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-2c1d621569",
+      "court": "ITAT",
+      "bench": "ITAT Pune",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Unexplained Income",
+      "title": "Section 68 Addition Unsustainable Without Examination of Material Evidence: ITAT Pune",
+      "parties": "ITAT Pune",
+      "secsOld": [
+        "68"
+      ],
+      "secsNew": [
+        "102"
+      ],
+      "holding": "The post Section 68 Addition Unsustainable Without Examination of Material Evidence: ITAT Pune appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/section-68-addition-unsustainable-without-examination-material-evidence-itat-pune.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-a29f941b40",
+      "court": "ITAT",
+      "bench": "ITAT Ranchi",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Direct Tax",
+      "title": "Pre-Checkmate PF/ESI Disallowance Under Section 143(1) Unsustainable: ITAT Ranchi",
+      "parties": "ITAT Ranchi",
+      "secsOld": [
+        "143"
+      ],
+      "secsNew": [],
+      "holding": "The post Pre-Checkmate PF/ESI Disallowance Under Section 143(1) Unsustainable: ITAT Ranchi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/pre-checkmate-pf-esi-disallowance-section-143-1-unsustainable-itat-ranchi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-bb7e9c393e",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Unexplained Income",
+      "title": "Recorded Sales Cannot Be Added Under Section 68 Without Rejecting Books: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [
+        "68"
+      ],
+      "secsNew": [
+        "102"
+      ],
+      "holding": "The post Recorded Sales Cannot Be Added Under Section 68 Without Rejecting Books: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/recorded-sales-cannot-added-section-68-without-rejecting-books-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-90ca740e24",
+      "court": "ITAT",
+      "bench": "ITAT Ahmedabad",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Upfront Industrial Land Lease Premium Is Allowable Revenue Expenditure: ITAT Ahmedabad",
+      "parties": "ITAT Ahmedabad",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Upfront Industrial Land Lease Premium Is Allowable Revenue Expenditure: ITAT Ahmedabad appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/upfront-industrial-land-lease-premium-allowable-revenue-expenditure-itat-ahmedabad.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-740b325f6a",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Survey-Based Additions Remanded Over Disputed Business Connection: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Survey-Based Additions Remanded Over Disputed Business Connection: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/survey-based-additions-remanded-disputed-business-connection-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-4f3bae674c",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Exemptions / 80P",
+      "title": "Gaushala Activities Are Charitable, Not Religious; Section 80G Approval Allowed: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [
+        "80G"
+      ],
+      "secsNew": [
+        "133"
+      ],
+      "holding": "The post Gaushala Activities Are Charitable, Not Religious; Section 80G Approval Allowed: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/gaushala-activities-charitable-not-religious-section-80g-approval-allowed-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-9d9c9eac64",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Unexplained Income",
+      "title": "Section 68 Addition Restricted to Family Loans With Unexplained Sources: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [
+        "68"
+      ],
+      "secsNew": [
+        "102"
+      ],
+      "holding": "The post Section 68 Addition Restricted to Family Loans With Unexplained Sources: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/section-68-addition-restricted-family-loans-unexplained-sources-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-a132b3e624",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Exemptions / 80P",
+      "title": "Section 12AB Rejection Without Confronting Adverse Evidence Set Aside: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [
+        "12AB"
+      ],
+      "secsNew": [],
+      "holding": "The post Section 12AB Rejection Without Confronting Adverse Evidence Set Aside: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/section-12ab-rejection-without-confronting-adverse-evidence-set-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-5903902dda",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Unexplained Income",
+      "title": "Section 68 Additions Deleted Following Earlier Year’s Ruling: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [
+        "68"
+      ],
+      "secsNew": [
+        "102"
+      ],
+      "holding": "The post Section 68 Additions Deleted Following Earlier Year’s Ruling: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/section-68-additions-deleted-earlier-years-ruling-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-d80c04d51b",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Reassessment",
+      "title": "Mere Mention of Section 143(2) Notice Cannot Validate Reassessment: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [
+        "143"
+      ],
+      "secsNew": [],
+      "holding": "The post Mere Mention of Section 143(2) Notice Cannot Validate Reassessment: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/mere-mention-section-143-2-notice-cannot-validate-reassessment-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-59b624e7e4",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Genuine Trading Transactions Cannot Be Treated as Accommodation Entries: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Genuine Trading Transactions Cannot Be Treated as Accommodation Entries: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/genuine-trading-transactions-cannot-treated-accommodation-entries-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-afe82151cc",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Exemptions / 80P",
+      "title": "Unregistered Trust Deed Alone Cannot Justify Denial of 12AB and 80G Registration: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [
+        "12AB"
+      ],
+      "secsNew": [],
+      "holding": "ITAT Delhi sets aside rejection of Section 12AB registration and 80G approval over an unregistered trust deed and directs fresh adjudication. The post Unregistered Trust Deed Alone Cannot Justify Denial of 12AB and 80G Registration: ITAT Delhi appeared firs…",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/unregistered-trust-deed-cannot-justify-denial-12ab-80g-registration-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-fdcf2f470a",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Refund & Interest",
+      "title": "Land Acquisition Interest Eligible for Section 10(37) Exemption: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [
+        "10"
+      ],
+      "secsNew": [
+        "11"
+      ],
+      "holding": "The post Land Acquisition Interest Eligible for Section 10(37) Exemption: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/land-acquisition-interest-eligible-section-10-37-exemption-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-3600291d47",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "CIT(A) Can Remand Ex Parte Section 144 Assessment to AO: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [
+        "144"
+      ],
+      "secsNew": [],
+      "holding": "The post CIT(A) Can Remand Ex Parte Section 144 Assessment to AO: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/cit-remand-parte-section-144-assessment-ao-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-414dd31338",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Refund & Interest",
+      "title": "Previously Assessed Interest Must Be Credited Against Peak Investment: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Previously Assessed Interest Must Be Credited Against Peak Investment: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/previously-assessed-interest-credited-against-peak-investment-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-b7e748c9a6",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Bogus Purchase Disallowance Reduced from 25% to 5% Based on Market Practices: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Bogus Purchase Disallowance Reduced from 25% to 5% Based on Market Practices: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/bogus-purchase-disallowance-reduced-25-percent-5-percent-based-market-practices-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-0ebf59eb8a",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Reassessment",
+      "title": "Reassessment Completed in Deceased Assessee’s Name Void Ab Initio: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Reassessment Completed in Deceased Assessee’s Name Void Ab Initio: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/reassessment-completed-deceased-assessees-void-ab-initio-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-fbc252351a",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Construction Costs and Genuine Brokerage Deductible in Capital Gains Computation: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Construction Costs and Genuine Brokerage Deductible in Capital Gains Computation: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/construction-costs-genuine-brokerage-deductible-capital-gains-computation-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-71ae217600",
+      "court": "HC",
+      "bench": "High Court",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Exemptions / 80P",
+      "title": "Profit from Incidental Sale of Plots Cannot Justify Cancellation of Charitable Trust Registration: HC",
+      "parties": "High Court",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Profit from Incidental Sale of Plots Cannot Justify Cancellation of Charitable Trust Registration: HC appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/profit-incidental-sale-plots-cannot-justify-cancellation-charitable-trust-registration-hc.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-003e659750",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "TOLA Cannot Revive Time-Barred Assessments Under Section 153(3): ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [
+        "153"
+      ],
+      "secsNew": [],
+      "holding": "The post TOLA Cannot Revive Time-Barred Assessments Under Section 153(3): ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/tola-cannot-revive-time-barred-assessments-section-153-3-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-390d39e117",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "DTAA / FTC",
+      "title": "CIT(A) Must Examine Tax Credit Claims in Section 154 Appeals on Merits: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [
+        "154"
+      ],
+      "secsNew": [],
+      "holding": "ITAT Delhi remands foreign tax credit of Rs.4.64 lakh and self-assessment tax credit of Rs.6.80 lakh for fresh adjudication by CIT(A). The post CIT(A) Must Examine Tax Credit Claims in Section 154 Appeals on Merits: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/cit-examine-tax-credit-claims-section-154-appeals-merits-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-a42c6c4d87",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Reopening Beyond Four Years Invalid Without Alleging Disclosure Failure: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Reopening Beyond Four Years Invalid Without Alleging Disclosure Failure: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/reopening-years-invalid-without-alleging-disclosure-failure-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-ee64122595",
+      "court": "ITAT",
+      "bench": "ITAT Kolkata",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Fresh Assessment Allowed on Additional Evidence Despite Earlier Non-Compliance: ITAT Kolkata",
+      "parties": "ITAT Kolkata",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "ITAT Kolkata sets aside Rs.3.93 crore cash credit addition and Rs.9.05 lakh expense disallowance for fresh assessment after considering additional evidence. The post Fresh Assessment Allowed on Additional Evidence Despite Earlier Non-Compliance: ITAT Kolkat…",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/fresh-assessment-allowed-additional-evidence-earlier-non-compliance-itat-kolkata.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-7186925127",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Refund & Interest",
+      "title": "Section 57(iii) Interest Deduction Cannot Be Denied Without Evidence: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [
+        "57"
+      ],
+      "secsNew": [],
+      "holding": "The post Section 57(iii) Interest Deduction Cannot Be Denied Without Evidence: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/section-57-iii-interest-deduction-cannot-denied-without-evidence-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-534dfe45fc",
+      "court": "ITAT",
+      "bench": "ITAT Hyderabad",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Timely Foreign Income Disclosure in Updated Return Escapes BMA: ITAT Hyderabad",
+      "parties": "ITAT Hyderabad",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Timely Foreign Income Disclosure in Updated Return Escapes BMA: ITAT Hyderabad appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/timely-foreign-income-disclosure-updated-return-escapes-bma-itat-hyderabad.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-4433d6ad65",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Direct Tax",
+      "title": "Belated Form 10E Filing Cannot Deny Section 89 Relief: ITAT Delhi",
+      "parties": "ITAT Delhi",
+      "secsOld": [
+        "89"
+      ],
+      "secsNew": [],
+      "holding": "The post Belated Form 10E Filing Cannot Deny Section 89 Relief: ITAT Delhi appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/belated-form-10e-filing-cannot-deny-section-89-relief-itat-delhi.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-96587555f7",
+      "court": "ITAT",
+      "bench": "ITAT Ahmedabad",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "TDS / TCS",
+      "title": "No TDS Default Under Section 201 for Compliance With Interim Court Orders: ITAT Ahmedabad",
+      "parties": "ITAT Ahmedabad",
+      "secsOld": [
+        "201"
+      ],
+      "secsNew": [],
+      "holding": "The post No TDS Default Under Section 201 for Compliance With Interim Court Orders: ITAT Ahmedabad appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/no-tds-default-section-201-compliance-interim-court-orders-itat-ahmedabad.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-d4d1616daa",
+      "court": "ITAT",
+      "bench": "ITAT Ahmedabad",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Capital Gains",
+      "title": "Same DVO Valuation Should Apply to Co-Owners Under Section 50C: ITAT Ahmedabad",
+      "parties": "ITAT Ahmedabad",
+      "secsOld": [
+        "50C"
+      ],
+      "secsNew": [],
+      "holding": "The post Same DVO Valuation Should Apply to Co-Owners Under Section 50C: ITAT Ahmedabad appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/dvo-valuation-apply-owners-section-50c-itat-ahmedabad.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-49e9bd9d84",
+      "court": "ITAT",
+      "bench": "ITAT Mumbai",
+      "date": "2026-12-28",
+      "outcome": "Remanded / Mixed",
+      "topic": "Reassessment",
+      "title": "AY 2015-16 Reassessment Notices from 1 April 2021 Time-Barred Even Above Rs.50 Lakh: ITAT Mumbai",
+      "parties": "ITAT Mumbai",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post AY 2015-16 Reassessment Notices from 1 April 2021 Time-Barred Even Above Rs.50 Lakh: ITAT Mumbai appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/ay-2015-16-reassessment-notices-1-april-2021-time-barred-rs-50-lakh-itat-mumbai.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "c-hc-2",
+      "court": "HC",
+      "bench": "Madras High Court",
+      "date": "2026-12-27",
+      "outcome": "Assessee Favour",
+      "topic": "Salary vs. Prof.",
+      "title": "Consultant Doctor's Fees Cannot Be Recharacterized as Salary",
+      "parties": "Madras HC (Dr. Mathew Cherian line)",
+      "secsOld": [
+        "194J"
+      ],
+      "secsNew": [
+        "393"
+      ],
+      "holding": "Independent fee-for-service hospital consultancy cannot be taxed as \"Salary\" (TDS 192) merely because administrative protocols apply.",
+      "facts": "AO treated consultant doctors as employees subject to Sec. 192 rather than 194J.",
+      "takeaway": "Key precedent distinguishing Sec. 393(1) Sl. 6(iii) from salary TDS Sec. 392.",
+      "url": "https://taxguru.in/income-tax/consultant-doctors-professional-income-cannot-taxed-salary-madras-high-court.html"
+    },
+    {
+      "id": "rc-c3bb39fe1d",
+      "court": "ITAT",
+      "bench": "ITAT Kolkata",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "IT Service Fees and Only Net Guarantee Commission Taxable in India: ITAT Kolkata",
+      "parties": "ITAT Kolkata",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post IT Service Fees and Only Net Guarantee Commission Taxable in India: ITAT Kolkata appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/service-fees-net-guarantee-commission-taxable-india-itat-kolkata.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-51c7dde8a8",
+      "court": "ITAT",
+      "bench": "ITAT Chennai",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Exemptions / 80P",
+      "title": "Educational Trust Eligible for Tax Exemption on Petrol Pump Business Income: ITAT Chennai",
+      "parties": "ITAT Chennai",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Educational Trust Eligible for Tax Exemption on Petrol Pump Business Income: ITAT Chennai appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/educational-trust-eligible-tax-exemption-petrol-pump-business-income-itat-chennai.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-6ad30f94e8",
+      "court": "ITAT",
+      "bench": "ITAT Rajkot",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Penalty",
+      "title": "Disallowance of Political Donation Under Section 80GGC Does Not Automatically Attract Penalty: ITAT Rajkot",
+      "parties": "ITAT Rajkot",
+      "secsOld": [
+        "80GGC"
+      ],
+      "secsNew": [],
+      "holding": "The post Disallowance of Political Donation Under Section 80GGC Does Not Automatically Attract Penalty: ITAT Rajkot appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/disallowance-political-donation-section-80ggc-not-automatically-attract-penalty-itat-rajkot.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-48268fbf0d",
+      "court": "ITAT",
+      "bench": "ITAT Mumbai",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "DTAA / FTC",
+      "title": "Management Training Without Transfer of Technology Not Taxable Under India-USA DTAA: ITAT Mumbai",
+      "parties": "ITAT Mumbai",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Management Training Without Transfer of Technology Not Taxable Under India-USA DTAA: ITAT Mumbai appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/management-training-without-transfer-technology-not-taxable-india-usa-dtaa-itat-mumbai.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-04abbb9f4f",
+      "court": "ITAT",
+      "bench": "ITAT Mumbai",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Uncorroborated WhatsApp Chats Cannot Establish On-Money Receipts: ITAT Mumbai",
+      "parties": "ITAT Mumbai",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Uncorroborated WhatsApp Chats Cannot Establish On-Money Receipts: ITAT Mumbai appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/uncorroborated-whatsapp-chats-cannot-establish-money-receipts-itat-mumbai.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-e3a94338db",
+      "court": "ITAT",
+      "bench": "ITAT Chennai",
+      "date": "2026-12-27",
+      "outcome": "Assessee Favour",
+      "topic": "Direct Tax",
+      "title": "Sale of Stock-in-Trade Not Capital Gains: ITAT Chennai Deletes Rs. 99 Lakh Addition",
+      "parties": "ITAT Chennai",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Sale of Stock-in-Trade Not Capital Gains: ITAT Chennai Deletes Rs. 99 Lakh Addition appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/sale-stock-trade-not-capital-gains-itat-chennai-deletes-rs-99-lakh-addition.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-fbbcf5ce83",
+      "court": "ITAT",
+      "bench": "ITAT Chennai",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Exemptions / 80P",
+      "title": "Preservation of Art Is Charitable Purpose: ITAT Chennai Directs 12AB Registration and 80G Approval",
+      "parties": "ITAT Chennai",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Preservation of Art Is Charitable Purpose: ITAT Chennai Directs 12AB Registration and 80G Approval appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/preservation-art-charitable-purpose-itat-chennai-directs-12ab-registration-80g-approval.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-2e79ae0f10",
+      "court": "ITAT",
+      "bench": "ITAT Chennai",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "ATM Cash Loading Agent’s Income Cannot Be Estimated on Entire Bank Credits: ITAT Chennai",
+      "parties": "ITAT Chennai",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post ATM Cash Loading Agent’s Income Cannot Be Estimated on Entire Bank Credits: ITAT Chennai appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/atm-cash-loading-agents-income-cannot-estimated-entire-bank-credits-itat-chennai.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-4bf30b291a",
+      "court": "ITAT",
+      "bench": "ITAT Chennai",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Reassessment",
+      "title": "Reassessment Based on Approval From Incorrect Specified Authority Invalid: ITAT Chennai",
+      "parties": "ITAT Chennai",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Reassessment Based on Approval From Incorrect Specified Authority Invalid: ITAT Chennai appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/reassessment-based-approval-incorrect-authority-invalid-itat-chennai.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-8d40f96714",
+      "court": "ITAT",
+      "bench": "ITAT Chennai",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Same Property Valuation Must Be Adopted for All Co-Owners: ITAT Chennai",
+      "parties": "ITAT Chennai",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Same Property Valuation Must Be Adopted for All Co-Owners: ITAT Chennai appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/property-valuation-adopted-owners-itat-chennai.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-e3b8b626a3",
+      "court": "ITAT",
+      "bench": "ITAT Chennai",
+      "date": "2026-12-27",
+      "outcome": "Assessee Favour",
+      "topic": "Exemptions / 80P",
+      "title": "Clerical Error in Form 10BB Cannot Justify Denial of Charitable Trust Exemption: ITAT Chennai",
+      "parties": "ITAT Chennai",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Clerical Error in Form 10BB Cannot Justify Denial of Charitable Trust Exemption: ITAT Chennai appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/clerical-error-form-10bb-cannot-justify-denial-charitable-trust-exemption-itat-chennai.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-cc427013a7",
+      "court": "HC",
+      "bench": "Delhi High Court",
+      "date": "2026-12-27",
+      "outcome": "Assessee Favour",
+      "topic": "Penalty",
+      "title": "Delhi HC Sets Aside Section 270A Penalty During Pendency of Assessment Appeal",
+      "parties": "Delhi High Court",
+      "secsOld": [],
+      "secsNew": [
+        "270A"
+      ],
+      "holding": "The post Delhi HC Sets Aside Section 270A Penalty During Pendency of Assessment Appeal appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/delhi-hc-sets-section-270a-penalty-pendency-assessment-appeal.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-888ea1c487",
+      "court": "ITAT",
+      "bench": "ITAT Mumbai",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Refund & Interest",
+      "title": "Section 40A(2)(b) Disallowance Invalid Without Evidence of Excessive Interest Compared to Market Rates: ITAT Mumbai",
+      "parties": "ITAT Mumbai",
+      "secsOld": [
+        "40A"
+      ],
+      "secsNew": [],
+      "holding": "The post Section 40A(2)(b) Disallowance Invalid Without Evidence of Excessive Interest Compared to Market Rates: ITAT Mumbai appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/section-40a-2-disallowance-invalid-without-evidence-excessive-interest-compared-market-rates-itat-mumbai.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-50f3c66f06",
+      "court": "ITAT",
+      "bench": "ITAT Mumbai",
+      "date": "2026-12-27",
+      "outcome": "Assessee Favour",
+      "topic": "Unexplained Income",
+      "title": "Broker’s Non-Response to Section 133(6) Notice Alone Cannot Justify Section 69 Addition: ITAT Mumbai",
+      "parties": "ITAT Mumbai",
+      "secsOld": [
+        "133",
+        "69"
+      ],
+      "secsNew": [],
+      "holding": "The post Broker’s Non-Response to Section 133(6) Notice Alone Cannot Justify Section 69 Addition: ITAT Mumbai appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/brokers-non-response-section-133-6-notice-cannot-justify-section-69-addition-itat-mumbai.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-2664312475",
+      "court": "ITAT",
+      "bench": "ITAT Mumbai",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Capital Gains",
+      "title": "Section 54 Exemption Dispute Requires Reasoned Adjudication by DRP: ITAT Mumbai",
+      "parties": "ITAT Mumbai",
+      "secsOld": [
+        "54"
+      ],
+      "secsNew": [],
+      "holding": "The post Section 54 Exemption Dispute Requires Reasoned Adjudication by DRP: ITAT Mumbai appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/section-54-exemption-dispute-requires-reasoned-adjudication-drp-itat-mumbai.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-c22d97e780",
+      "court": "ITAT",
+      "bench": "ITAT Mumbai",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Section 56(2)(x) Inapplicable to Self-Funded Property Redevelopment: ITAT Mumbai",
+      "parties": "ITAT Mumbai",
+      "secsOld": [
+        "56"
+      ],
+      "secsNew": [],
+      "holding": "The post Section 56(2)(x) Inapplicable to Self-Funded Property Redevelopment: ITAT Mumbai appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/section-56-2-inapplicable-funded-property-redevelopment-itat-mumbai.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-5f5e85dd8b",
+      "court": "ITAT",
+      "bench": "ITAT Kolkata",
+      "date": "2026-12-27",
+      "outcome": "Assessee Favour",
+      "topic": "Reassessment",
+      "title": "Search-Based Reassessment Without Incriminating Material Liable to Be Quashed: ITAT Kolkata",
+      "parties": "ITAT Kolkata",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Search-Based Reassessment Without Incriminating Material Liable to Be Quashed: ITAT Kolkata appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/search-based-reassessment-without-incriminating-material-liable-quashed-itat-kolkata.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-23208b36c4",
+      "court": "ITAT",
+      "bench": "ITAT Mumbai",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Capital Subsidies Excludable from MAT Book Profit: ITAT Mumbai",
+      "parties": "ITAT Mumbai",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Capital Subsidies Excludable from MAT Book Profit: ITAT Mumbai appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/capital-subsidies-excludable-mat-book-profit-itat-mumbai.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-5c325d9e2f",
+      "court": "ITAT",
+      "bench": "ITAT Mumbai",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Exemptions / 80P",
+      "title": "Section 12AB Registration Cannot Be Denied Merely for Absence of Formal Trust Deed: ITAT Mumbai",
+      "parties": "ITAT Mumbai",
+      "secsOld": [
+        "12AB"
+      ],
+      "secsNew": [],
+      "holding": "The post Section 12AB Registration Cannot Be Denied Merely for Absence of Formal Trust Deed: ITAT Mumbai appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/section-12ab-registration-cannot-denied-absence-formal-trust-deed-itat-mumbai.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-f3776f7809",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "ITAT Delhi Directs Removal of Unlawful Condition in ASSOCHAM Registration",
+      "parties": "ITAT Delhi",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post ITAT Delhi Directs Removal of Unlawful Condition in ASSOCHAM Registration appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/itat-delhi-directs-removal-unlawful-condition-assocham-registration.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-358f7facb2",
+      "court": "ITAT",
+      "bench": "ITAT Ahmedabad",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Rule 8D Cannot Be Applied Mechanically Without Requisite Satisfaction: ITAT Ahmedabad",
+      "parties": "ITAT Ahmedabad",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Rule 8D Cannot Be Applied Mechanically Without Requisite Satisfaction: ITAT Ahmedabad appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/rule-8d-cannot-applied-mechanically-without-requisite-satisfaction-itat-ahmedabad.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-a06805180c",
+      "court": "ITAT",
+      "bench": "ITAT Lucknow",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Reassessment",
+      "title": "Reassessment Notice Issued Beyond Surviving Limitation Period Invalid: ITAT Lucknow",
+      "parties": "ITAT Lucknow",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Reassessment Notice Issued Beyond Surviving Limitation Period Invalid: ITAT Lucknow appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/reassessment-notice-issued-surviving-limitation-period-invalid-itat-lucknow.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-5ca16637dc",
+      "court": "ITAT",
+      "bench": "ITAT Jaipur",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Construction Cost Must Be Valued Using Year-Specific PWD Rates: ITAT Jaipur",
+      "parties": "ITAT Jaipur",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Construction Cost Must Be Valued Using Year-Specific PWD Rates: ITAT Jaipur appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/construction-cost-valued-year-specific-pwd-rates-itat-jaipur.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-0c2e4a0d2d",
+      "court": "HC",
+      "bench": "Punjab and Haryana High Court",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Reassessment",
+      "title": "Reassessment Notice Issued by Jurisdictional AO Invalid: Punjab and Haryana High Court",
+      "parties": "Punjab and Haryana High Court",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Reassessment Notice Issued by Jurisdictional AO Invalid: Punjab and Haryana High Court appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/reassessment-notice-issued-jurisdictional-ao-invalid-punjab-haryana-high-court.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-ff97a78a8b",
+      "court": "HC",
+      "bench": "Patna High Court",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Appeals",
+      "title": "Revenue Cannot Selectively Appeal Common ITAT Order Without Just Cause: Patna HC",
+      "parties": "Patna High Court",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Revenue Cannot Selectively Appeal Common ITAT Order Without Just Cause: Patna HC appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/revenue-cannot-selectively-appeal-common-itat-order-without-patna-high-court.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-fa8bd7eebc",
+      "court": "ITAT",
+      "bench": "ITAT Surat",
+      "date": "2026-12-27",
+      "outcome": "Assessee Favour",
+      "topic": "Appeals",
+      "title": "Hospital Receipts Taxable as Business Income; Section 35AD Deduction Allowed in Revised Return: ITAT Surat",
+      "parties": "ITAT Surat",
+      "secsOld": [
+        "35AD"
+      ],
+      "secsNew": [],
+      "holding": "The post Hospital Receipts Taxable as Business Income; Section 35AD Deduction Allowed in Revised Return: ITAT Surat appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/hospital-receipts-taxable-business-income-section-35ad-deduction-allowed-revised-return-itat-surat.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-db64310934",
+      "court": "ITAT",
+      "bench": "ITAT Indore",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Section 115BBE Inapplicable to Surrendered Income Where Seized Documents Establish Its Source: ITAT Indore",
+      "parties": "ITAT Indore",
+      "secsOld": [
+        "115BBE"
+      ],
+      "secsNew": [],
+      "holding": "The post Section 115BBE Inapplicable to Surrendered Income Where Seized Documents Establish Its Source: ITAT Indore appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/section-115bbe-inapplicable-surrendered-income-seized-documents-establish-source-itat-indore.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-c99f004658",
+      "court": "HC",
+      "bench": "Madras High Court",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Mere Declaration of Seized Cash as Commission Income Cannot Avoid Tax Under Section 115BBE: Madras HC",
+      "parties": "Madras High Court",
+      "secsOld": [
+        "115BBE"
+      ],
+      "secsNew": [],
+      "holding": "The post Mere Declaration of Seized Cash as Commission Income Cannot Avoid Tax Under Section 115BBE: Madras HC appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/mere-declaration-seized-cash-commission-income-cannot-avoid-tax-section-115bbe-madras-hc.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-68c821c53f",
+      "court": "HC",
+      "bench": "Bombay High Court",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Refund & Interest",
+      "title": "Interest-Bearing Friendly Loans Do Not Automatically Constitute Money-Lending Business: Bombay HC",
+      "parties": "Bombay High Court",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "The post Interest-Bearing Friendly Loans Do Not Automatically Constitute Money-Lending Business: Bombay HC appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/interest-bearing-friendly-loans-not-automatically-constitute-money-lending-business-bombay-hc.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-0b72a97f2e",
+      "court": "ITAT",
+      "bench": "ITAT Kolkata",
+      "date": "2026-12-27",
+      "outcome": "Remanded / Mixed",
+      "topic": "Reassessment",
+      "title": "Section 148 Notice Emailed After Expiry of Limitation Invalidates Reassessment: ITAT Kolkata",
+      "parties": "ITAT Kolkata",
+      "secsOld": [
+        "148"
+      ],
+      "secsNew": [
+        "280"
+      ],
+      "holding": "The post Section 148 Notice Emailed After Expiry of Limitation Invalidates Reassessment: ITAT Kolkata appeared first on TaxGuru .",
+      "facts": "Indexed automatically from TaxGuru Income Tax.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://taxguru.in/income-tax/section-148-notice-emailed-expiry-limitation-invalidates-reassessment-itat-kolkata.html",
+      "source": "TaxGuru Income Tax",
+      "autoSynced": true
+    },
+    {
+      "id": "c-hc-3",
+      "court": "HC",
+      "bench": "Bombay High Court",
+      "date": "2026-12-26",
+      "outcome": "Assessee Favour",
+      "topic": "Reassessment",
+      "title": "Extended 10-Year Limitation Cannot Revive Time-Barred Years",
+      "parties": "Bombay High Court (Dec 2026)",
+      "secsOld": [
+        "148",
+        "148A"
+      ],
+      "secsNew": [
+        "280"
+      ],
+      "holding": "Amended extended reassessment period cannot resurrect years already time-barred under legacy Sec. 149.",
+      "facts": "Challenge to Sec. 148A(d) order and Sec. 148 notice.",
+      "takeaway": "Always test old Sec. 149 limitation first.",
+      "url": "https://taxguru.in/income-tax/extended-10-year-reassessment-limitation-cannot-revive-time-barred-cases-bombay-hc.html"
+    },
+    {
+      "id": "c-itat-3",
+      "court": "ITAT",
+      "bench": "ITAT Chennai",
+      "date": "2026-12-26",
+      "outcome": "Assessee Favour",
+      "topic": "Co-op / 80P",
+      "title": "Co-operative Bank Deposit Interest Eligible u/s 80P(2)(d)",
+      "parties": "ITAT Chennai Bench",
+      "secsOld": [
+        "80C"
+      ],
+      "secsNew": [
+        "123"
+      ],
+      "holding": "Interest earned by a credit/co-op society on deposits with co-operative banks qualifies for deduction u/s 80P(2)(d) (new Sec. 149).",
+      "facts": "Disallowance reversed following coordinate precedents.",
+      "takeaway": "Strong precedent for co-operative societies.",
+      "url": "https://taxguru.in/income-tax/interest-deposits-operative-banks-eligible-section-80p-2-deduction-itat-chennai.html"
+    },
+    {
+      "id": "rc-9d22333046",
+      "court": "HC",
+      "bench": "Karnataka High Court",
+      "date": "2026-12-25",
+      "outcome": "Remanded / Mixed",
+      "topic": "Direct Tax",
+      "title": "Karnataka HC: Income Tax Appeals Below £2 Crore Not Maintainable",
+      "parties": "Karnataka High Court · CAclubindia",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "Reported Karnataka High Court ruling dated 2026-12-25. Open judgment summary for full facts and citations.",
+      "facts": "Indexed automatically from CAclubindia.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUlBaanQ3ZUFHLXBPMnZEcU96bi04NUFrRGFYMXR2bFR5cmVHZFppRHkyMEx6WEhxX2RJQl9hSXhBNTBOdzBmdUt0UmVIQl9Db0RYeHRtTEF4THExRzFFLUlYZVhJeUctcVlHYlJZRUZlWkpraElKYmI0bWV2Vm9ldHJtczh2UmNiNVB3UkhLXzBtUXc2V21JTDlnWmVHdzU5b1NiWjEtZ18wOW9qSFViSFZMOHJVOFdWLWlHWmFBUDFudXlrWjRRQlR4NVAzWUdHd3BYU3lPY3lycG15X092THRWeUFfcnh3ZWI2Q1dkUjR6UFFTRkVmM0tDUURyWFJZcHFmRnRCdloybktz?oc=5",
+      "source": "CAclubindia",
+      "autoSynced": true
+    },
+    {
+      "id": "c-hc-4",
+      "court": "HC",
+      "bench": "Karnataka High Court",
+      "date": "2026-12-22",
+      "outcome": "Revenue Favour",
+      "topic": "Reassessment",
+      "title": "7-Day Notice Period u/s 148A(b) Includes Public Holidays",
+      "parties": "ITO v. Mallavaram Rajendran Reddy (WA 247/2026)",
+      "secsOld": [
+        "148A"
+      ],
+      "secsNew": [
+        "280"
+      ],
+      "holding": "Minimum 7 days under Sec. 148A(b) means calendar days, NOT seven working days; public holidays need not be excluded.",
+      "facts": "Notice allowed 22 Feb to 3 Mar incl. holidays; DB remanded other grounds.",
+      "takeaway": "Count calendar days strictly on show-cause replies.",
+      "url": "https://taxguru.in/income-tax/section-148a-day-period-includes-public-holidays-karnataka-high-court.html"
+    },
+    {
+      "id": "rc-bbb31ccc29",
+      "court": "ITAT",
+      "bench": "ITAT Kolkata",
+      "date": "2026-12-21",
+      "outcome": "Remanded / Mixed",
+      "topic": "Reassessment",
+      "title": "ITAT Kolkata annuls faceless reassessment done before CBDT Notification dated 29.03.2022 for lack of jurisdiction - TaxCorp AI",
+      "parties": "ITAT Kolkata · TaxCorp AI",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "Reported ITAT Kolkata ruling dated 2026-12-21. Open judgment summary for full facts and citations.",
+      "facts": "Indexed automatically from TaxCorp AI.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeHVuejRZNEF4TnhzeDJhOG9yWV9WLURLYTR3ZS1JRE40bjdmdzl2U0ZXaGZyeHJlS3M4TjlCdWw2dmQ5MU1icjVFUkVEY3ZaY1BBY285a0I3NURGQzVCTjIxVzdKZVhiRmM1bmk0RVdURy1zS0xjTmJyMGJiRlU3YTFoaEV1WmwzLXVQaUc2WGJDalEyR0xLTGZLLUducVdMVGZxellpNTZ1Ym8?oc=5",
+      "source": "TaxCorp AI",
+      "autoSynced": true
+    },
+    {
+      "id": "rc-a0fddaab05",
+      "court": "HC",
+      "bench": "Allahabad High Court",
+      "date": "2026-12-16",
+      "outcome": "Assessee Favour",
+      "topic": "Direct Tax",
+      "title": "CBDT Circular Cannot Override Statutory Timeline for Income Tax Appeals: Allahabad HC",
+      "parties": "Allahabad High Court · TaxGuru",
+      "secsOld": [],
+      "secsNew": [],
+      "holding": "Reported Allahabad High Court ruling dated 2026-12-16. Open judgment summary for full facts and citations.",
+      "facts": "Indexed automatically from TaxGuru.",
+      "takeaway": "Verify full text & operative order before citing in submissions.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa0x0cHJjamFWWVQ3ZXpoWnB4UFdaRjRYSlJEbU41UHBXWDRiOGNkNkNGaDJaYy1TNVdxcGhmZDR6MTJaazQzdVNVeERSSjQyOGh3MF9WWnFGOW9qMlkwLW1yX2I4LUYxUlJyaTc4dVlQQTZGWU1hbUtPVU44QnJnREhkQjRPdGIxSUZoLTFmbHJVcEJka2Z4Vi1SVFVGbEVmbHRsXzJoX1BZT0ZNZVNKVnNxbUpudw?oc=5",
+      "source": "TaxGuru",
+      "autoSynced": true
+    },
+    {
+      "id": "c-hc-5",
+      "court": "HC",
+      "bench": "Bombay High Court",
+      "date": "2026-12-11",
+      "outcome": "Assessee Favour",
+      "topic": "Reassessment",
+      "title": "Mandatory Faceless Reassessment Procedure Cannot Be Overridden",
+      "parties": "Bombay High Court (Dec 2026)",
+      "secsOld": [
+        "148"
+      ],
+      "secsNew": [
+        "280"
+      ],
+      "holding": "Statutory faceless procedure binds tax authorities; bypassing automated faceless allocation vitiates jurisdiction.",
+      "facts": "Challenge to non-faceless reassessment notice.",
+      "takeaway": "Monitor SC batch ruling alongside Bombay HC precedent.",
+      "url": "https://taxguru.in/income-tax/mandatory-faceless-reassessment-procedure-cannot-overridden-income-tax-authorities-bombay-hc.html"
+    },
+    {
+      "id": "c-itat-4",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-11",
+      "outcome": "Assessee Favour",
+      "topic": "Capital Gains",
+      "title": "Sec. 54F Relief Allowed Despite Non-Deposit in CGAS (2-Yr Purchase)",
+      "parties": "Nirmal Bhatti v. ITO",
+      "secsOld": [
+        "72"
+      ],
+      "secsNew": [
+        "72"
+      ],
+      "holding": "Exemption u/s 54F (new Sec. 86) cannot be denied solely for keeping funds in an ordinary bank account instead of CGAS if house is purchased within 2 years.",
+      "facts": "Sale ₹2.25 Cr; new property ₹1.60 Cr purchased within 2 yrs.",
+      "takeaway": "Substantive compliance upheld; still prefer CGAS to avoid disputes.",
+      "url": "https://taxguru.in/income-tax/section-54f-relief-allowed-cgas-non-deposit-house-purchased-years-itat-delhi.html"
+    },
+    {
+      "id": "c-sc-1",
+      "court": "SC",
+      "bench": "Supreme Court of India",
+      "date": "2026-12-05",
+      "outcome": "Assessee Favour",
+      "topic": "Reassessment",
+      "title": "SC Directs High Courts to Defer Judgments on JAO Reassessment Powers",
+      "parties": "ACIT v. Aristo Pharmaceuticals Pvt. Ltd.",
+      "secsOld": [
+        "148"
+      ],
+      "secsNew": [
+        "280"
+      ],
+      "holding": "Directed High Courts to defer pronouncing judgments on Jurisdictional AO vs. Faceless AO reassessment notice validity pending authoritative resolution.",
+      "facts": "Follows April 2026 remands across writ challenges contesting JAO-issued Sec. 148 notices vs Sec. 151A faceless mandate.",
+      "takeaway": "Verify SC deferral status before raising JAO notice challenges for pre-2026 years.",
+      "url": "https://taxguru.in/income-tax/sc-directs-high-courts-defer-judgments-jao-reassessment-powers.html"
+    },
+    {
+      "id": "c-sc-2",
+      "court": "SC",
+      "bench": "Supreme Court of India",
+      "date": "2026-12-05",
+      "outcome": "Assessee Favour",
+      "topic": "Refund & Interest",
+      "title": "Courts Can Award Compensation for Inordinate Delay in Refund Interest",
+      "parties": "Supreme Court (Kanhaiya Lal & Ors.)",
+      "secsOld": [
+        "139"
+      ],
+      "secsNew": [
+        "536"
+      ],
+      "holding": "Constitutional courts can grant compensation where the department causes inordinate, unjustified delay in paying statutory refund interest (old 244A / new 437).",
+      "facts": "Assessee suffered protracted delay despite clear appellate entitlement.",
+      "takeaway": "Strengthens leverage when refund interest is stalled.",
+      "url": "https://taxguru.in/income-tax/courts-award-compensation-inordinate-delay-income-tax-refund-interest.html"
+    },
+    {
+      "id": "c-sc-3",
+      "court": "SC",
+      "bench": "Supreme Court of India",
+      "date": "2026-12-03",
+      "outcome": "Assessee Favour",
+      "topic": "Search Approval",
+      "title": "SC Dismisses Revenue SLPs on Mechanical Sec. 153D Approvals",
+      "parties": "PCIT v. Assessees (SLP 57632/2026)",
+      "secsOld": [
+        "148"
+      ],
+      "secsNew": [
+        "280"
+      ],
+      "holding": "Refused to interfere with HC orders quashing search assessments backed by rubber-stamp approvals lacking independent application of mind.",
+      "facts": "Combined approvals signed without independent examination of seized material.",
+      "takeaway": "Non-application of mind in statutory sanctions remains fatal.",
+      "url": "https://taxguru.in/income-tax/supreme-court-dismisses-revenue-slps-mechanical-section-153d-approval-cases.html"
+    }
+  ]
+}

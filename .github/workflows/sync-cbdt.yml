@@ -1,0 +1,43 @@
+name: Sync Indian Income Tax Updates
+
+on:
+  schedule:
+    # Runs automatically every 6 hours (UTC)
+    - cron: '17 */6 * * *'
+  workflow_dispatch: {}
+  push:
+    paths:
+      - 'scripts/sync.mjs'
+      - 'seed-baseline.json'
+      - '.github/workflows/sync-cbdt.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run live feed sync
+        run: node scripts/sync.mjs
+
+      - name: Commit updated updates.json if changed
+        run: |
+          if git diff --quiet updates.json; then
+            echo "No new tax updates or judgments found."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add updates.json
+          git commit -m "chore(feed): sync updates.json [skip ci]"
+          git push

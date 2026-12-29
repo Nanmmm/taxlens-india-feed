@@ -1,0 +1,619 @@
+{
+  "updates": [
+    {
+      "id": "n167",
+      "date": "2026-12-14",
+      "ref": "Notification No. 167/2026",
+      "gazette": "G.S.R. 1064(E)",
+      "cat": "rules",
+      "act": "2025",
+      "title": "Income-tax (Twelfth Amendment) Rules, 2026: Foreign Cos. & Data Centres",
+      "eff": "Date of Gazette publication",
+      "sum": "Inserts Rules 281C & 281D and notifies Forms 173C & 173D for annual reporting under Schedule IV.",
+      "detail": "Exercising powers under section 533 read with Schedule IV of the Income-tax Act, 2025, CBDT mandates Form 173C (foreign companies claiming Schedule IV Sl. 13C exemption) and Form 173D (specified data centres under Schedule IV Note 3(c)(ii)).",
+      "pts": [
+        "Rule 281C / Form 173C: Foreign companies (Sch. IV Sl. 13C).",
+        "Rule 281D / Form 173D: Specified data centres (Sch. IV Note 3(c)(ii))."
+      ],
+      "secs": [
+        "11",
+        "Schedule IV"
+      ],
+      "forms": [
+        "Form 173C",
+        "Form 173D"
+      ],
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    {
+      "id": "n166",
+      "date": "2026-12-09",
+      "ref": "Notification No. 166/2026",
+      "gazette": "G.S.R. 1046(E)",
+      "cat": "notification",
+      "act": "2025",
+      "title": "Corrigendum to Form No. 180A (New Development Bank Filing)",
+      "eff": "Immediate",
+      "sum": "Substitutes Sl. No. 9 in Part B of Form No. 180A with \"Total interest paid/credited during the year in India:\".",
+      "detail": "Technical corrigendum to Notif. 155/2026 (Rule 288A) clarifying NDB annual reporting covers India-sourced interest only.",
+      "pts": [
+        "Clarifies Part B Sl. No. 9 wording in Form 180A."
+      ],
+      "secs": [
+        "11"
+      ],
+      "forms": [
+        "Form 180A"
+      ],
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    {
+      "id": "n165",
+      "date": "2026-12-08",
+      "ref": "Notification No. 165/2026",
+      "gazette": "S.O. 6663(E)",
+      "cat": "notification",
+      "act": "both",
+      "title": "Rescission of India–Montenegro DTAA Notification (S.O. 96(E) of 2009)",
+      "eff": "Gazette publication",
+      "sum": "Rescinds 2009 India–Montenegro DTAA notification u/s 90 of 1961 Act prospectively; prior actions saved.",
+      "detail": "Rescinds Notification No. 4/2009 [S.O. 96(E)] without affecting anything done or omitted prior to rescission.",
+      "pts": [
+        "Prospective rescission; legacy assessments unaffected."
+      ],
+      "secs": [
+        "90",
+        "159"
+      ],
+      "forms": [
+        "Form 10F"
+      ],
+      "url": "https://icai.org/post/7242"
+    },
+    {
+      "id": "n162",
+      "date": "2026-12-04",
+      "ref": "Notification No. 162/2026",
+      "gazette": "S.O. 6584(E)",
+      "cat": "order",
+      "act": "both",
+      "title": "Removal of Difficulties (2nd) Order: Rule 75 Extended to 1961 Act",
+      "eff": "AY 2026-27 & earlier",
+      "sum": "Extends Rule 75 residence verification (Rules 2026) to legacy section 90 DTAA claims.",
+      "detail": "Eliminates divergence between ongoing 1961 Act assessments and the 2025 Act documentation framework.",
+      "pts": [
+        "Bridges Rule 75 onto Sec. 90 claims."
+      ],
+      "secs": [
+        "90",
+        "159"
+      ],
+      "forms": [
+        "Form 41",
+        "Form 41A",
+        "Form 10F"
+      ],
+      "url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-162-2026-pdf"
+    },
+    {
+      "id": "n161",
+      "date": "2026-12-04",
+      "ref": "Notification No. 161/2026",
+      "gazette": "G.S.R. 1032(E)",
+      "cat": "rules",
+      "act": "2025",
+      "title": "Revised Rule 75 & Forms 41 / 41A for Non-Resident DTAA Relief",
+      "eff": "Gazette publication",
+      "sum": "Substitutes Rule 75 replacing Form 10F with Form 41A (pre-Apr 2017 investments) and Form 41 (post-Apr 2017).",
+      "detail": "Requires certified proof of investment date where grandfathering applies; supports partial electronic pre-filling.",
+      "pts": [
+        "Form 41A: pre-1 Apr 2017 transfers.",
+        "Form 41: post-1 Apr 2017 & other income."
+      ],
+      "secs": [
+        "159",
+        "90"
+      ],
+      "forms": [
+        "Form 41",
+        "Form 41A"
+      ],
+      "url": "https://www.incometaxindia.gov.in/documents/d/guest/notification-no-161-2026-1-pdf"
+    },
+    {
+      "id": "n157",
+      "date": "2026-11-30",
+      "ref": "Notification No. 157/2026",
+      "gazette": "CBDT Notification",
+      "cat": "notification",
+      "act": "2025",
+      "title": "Zero TDS on SPV Dividends to Business Trust Unit Holders",
+      "eff": "TY 2026-27",
+      "sum": "No TDS u/s 393(1) Sl. 4(ii) on REIT/InvIT SPV dividends where SPV opted for Sec. 200 (22% regime).",
+      "detail": "Eliminates withholding drag on qualifying pass-through dividends for Tax Year 2026-27.",
+      "pts": [
+        "SPV must opt u/s 200 (ex-115BAA)."
+      ],
+      "secs": [
+        "393"
+      ],
+      "forms": [
+        "Form 16 / 16A"
+      ],
+      "url": "https://icai.org/post/7242"
+    },
+    {
+      "id": "n156",
+      "date": "2026-11-30",
+      "ref": "Notification No. 156/2026",
+      "gazette": "CBDT Notification",
+      "cat": "rules",
+      "act": "2025",
+      "title": "Rule 281B & Form 173B for Non-Resident Schedule IV Filings",
+      "eff": "Gazette publication",
+      "sum": "Prescribes annual electronic information return Form 173B under Schedule IV [Table: Sl. No. 13B].",
+      "detail": "Companion reporting rule inserted in Income-tax Rules, 2026.",
+      "pts": [
+        "Adds Rule 281B & Form 173B."
+      ],
+      "secs": [
+        "11"
+      ],
+      "forms": [
+        "Form 173B"
+      ],
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    {
+      "id": "n155",
+      "date": "2026-11-27",
+      "ref": "Notification No. 155/2026",
+      "gazette": "9th Amendment Rules",
+      "cat": "rules",
+      "act": "2025",
+      "title": "Rule 288A & Form 180A for New Development Bank (NDB)",
+      "eff": "Gazette publication",
+      "sum": "Mandates annual electronic Form 180A for NDB Schedule VII Sl. 49 exemption.",
+      "detail": "Refined by Corrigendum Notif. 166/2026 dated 9 Dec 2026.",
+      "pts": [
+        "Requires interest paid/credited disclosures."
+      ],
+      "secs": [
+        "11"
+      ],
+      "forms": [
+        "Form 180A"
+      ],
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    {
+      "id": "n153",
+      "date": "2026-11-25",
+      "ref": "Notification No. 153/2026",
+      "gazette": "Removal of Difficulties",
+      "cat": "order",
+      "act": "1961",
+      "title": "Transfer Pricing Tolerance Range: 1% / 3% (AY 2026-27)",
+      "eff": "AY 2026-27",
+      "sum": "Retains ALP variation tolerance at 1% (wholesale trading) and 3% (all other cases) u/s 92C(2).",
+      "detail": "Transaction price deemed arm's length if within notified tolerance band.",
+      "pts": [
+        "1% wholesale; 3% other transactions."
+      ],
+      "secs": [
+        "536"
+      ],
+      "forms": [
+        "Form 3CEB"
+      ],
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    {
+      "id": "n141",
+      "date": "2026-11-04",
+      "ref": "Notification No. 141/2026",
+      "gazette": "CBDT Notification",
+      "cat": "notification",
+      "act": "2025",
+      "title": "Zero TDS on Dividends Between IFSC Aircraft Leasing Units",
+      "eff": "01 Apr 2026",
+      "sum": "Waives TDS u/s 393(1) Sl. 7 on inter-IFSC aircraft-leasing unit dividends on Form 1(N).",
+      "detail": "Effective retrospectively from commencement of Tax Year 2026-27.",
+      "pts": [
+        "Requires Form 1(N) declaration."
+      ],
+      "secs": [
+        "393"
+      ],
+      "forms": [
+        "Form 1(N)"
+      ],
+      "url": "https://www.incometax.gov.in/iec/foportal/latest-news"
+    },
+    {
+      "id": "n135",
+      "date": "2026-10-13",
+      "ref": "Notification No. 135/2026",
+      "gazette": "CBDT Protocol",
+      "cat": "notification",
+      "act": "both",
+      "title": "India–Mauritius DTAA Amending Protocol Notified",
+      "eff": "Per protocol terms",
+      "sum": "Modernizes India–Mauritius treaty anti-abuse provisions; impacts FPIs & holding companies.",
+      "detail": "Review alongside GAAR and revised Rule 75 Forms 41/41A.",
+      "pts": [
+        "Updates double taxation anti-abuse framework."
+      ],
+      "secs": [
+        "159",
+        "90"
+      ],
+      "forms": [
+        "Form 41",
+        "Form 41A"
+      ],
+      "url": "https://icai.org/post/7242"
+    },
+    {
+      "id": "c07",
+      "date": "2026-09-28",
+      "ref": "Circular No. 07/2026",
+      "gazette": "Order u/s 119",
+      "cat": "circular",
+      "act": "1961",
+      "title": "Extension of Tax Audit & ITR Deadlines (AY 2026-27)",
+      "eff": "AY 2026-27 Audit",
+      "sum": "Extended tax audit & return filing due dates for audit cases transitioning under 1961 Act.",
+      "detail": "Administrative relief under section 119 for AY 2026-27.",
+      "pts": [
+        "Covers ITR-3/5/6 & Form 3CD."
+      ],
+      "secs": [
+        "139",
+        "63",
+        "263"
+      ],
+      "forms": [
+        "Form 3CD",
+        "ITR-1 to ITR-7"
+      ],
+      "url": "https://icai.org/post/7242"
+    },
+    {
+      "id": "sft26",
+      "date": "2026-09-10",
+      "ref": "Notif. 1/2026 & 2/2026",
+      "gazette": "DGIT (Systems) | Rule 237",
+      "cat": "rules",
+      "act": "2025",
+      "title": "SFT Formats: Depository (SFT-2517) & Mutual Fund (SFT-2518)",
+      "eff": "TY 2026-27",
+      "sum": "Specifies u/s 508(1) technical schemas feeding into Form 168 (replacing AIS).",
+      "detail": "Replaces legacy 285BA formats for depositories & RTAs.",
+      "pts": [
+        "Populates Form 168 from TY 2026-27."
+      ],
+      "secs": [
+        "508",
+        "510"
+      ],
+      "forms": [
+        "SFT-2517",
+        "SFT-2518",
+        "Form 168"
+      ],
+      "url": "https://icai.org/post/7242"
+    },
+    {
+      "id": "n85",
+      "date": "2026-07-15",
+      "ref": "Notification No. 85/2026",
+      "gazette": "CBDT Notification",
+      "cat": "notification",
+      "act": "2025",
+      "title": "Cost Inflation Index (CII) for FY/TY 2026-27 Set at 384",
+      "eff": "TY 2026-27",
+      "sum": "Notifies CII = 384 u/s 72(8)(a) for eligible grandfathered long-term capital gains.",
+      "detail": "Used where resident individuals/HUFs elect 20% with indexation on pre-23 Jul 2024 property.",
+      "pts": [
+        "CII = 384 (old Sec. 48 power → 72(8)(a))."
+      ],
+      "secs": [
+        "72"
+      ],
+      "forms": [
+        "ITR-1 to ITR-7"
+      ],
+      "url": "https://icai.org/post/7242"
+    },
+    {
+      "id": "f536",
+      "date": "2026-07-06",
+      "ref": "F. No. 370149/107/2026-TPL",
+      "gazette": "Transition FAQs",
+      "cat": "guidance",
+      "act": "both",
+      "title": "Official FAQs on Section 536 Transition (Repeals & Savings)",
+      "eff": "01 Apr 2026+",
+      "sum": "Confirms pre-2026 cases stay under 1961 Act, 15-yr MAT/AMT credit carry-forward & Form 168 replacing AIS.",
+      "detail": "Master CBDT Q&A bridging repealed 1961 Act with 2025 Act.",
+      "pts": [
+        "Pre-2026 proceedings stay on 1961 section numbers.",
+        "Form 168 succeeds AIS."
+      ],
+      "secs": [
+        "536",
+        "206",
+        "510"
+      ],
+      "forms": [
+        "Form 168"
+      ],
+      "url": "https://www.incometaxindia.gov.in/documents/81799/11848482/FAQs-on-Interplay-and-Transition.pdf"
+    },
+    {
+      "id": "pr04",
+      "date": "2026-04-01",
+      "ref": "Press Release (01-04-2026)",
+      "gazette": "PIB PRID 2248005",
+      "cat": "press_release",
+      "act": "2025",
+      "title": "Income-tax Act, 2025 Enters Into Force Nationwide",
+      "eff": "01 Apr 2026",
+      "sum": "536 sections, 23 chapters, 16 schedules, single \"Tax Year\", and tabularized drafting.",
+      "detail": "Act No. 30 of 2025 amended by Finance Act 2026. Zero new taxes; cleaner structure.",
+      "pts": [
+        "819 → 536 sections; 47 → 23 chapters."
+      ],
+      "secs": [
+        "3",
+        "536"
+      ],
+      "forms": [],
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248005&reg=48&lang=2"
+    }
+  ],
+  "cases": [
+    {
+      "id": "c-sc-1",
+      "court": "SC",
+      "bench": "Supreme Court of India",
+      "date": "2026-12-05",
+      "outcome": "Assessee Favour",
+      "topic": "Reassessment",
+      "title": "SC Directs High Courts to Defer Judgments on JAO Reassessment Powers",
+      "parties": "ACIT v. Aristo Pharmaceuticals Pvt. Ltd.",
+      "secsOld": [
+        "148"
+      ],
+      "secsNew": [
+        "280"
+      ],
+      "holding": "Directed High Courts to defer pronouncing judgments on Jurisdictional AO vs. Faceless AO reassessment notice validity pending authoritative resolution.",
+      "facts": "Follows April 2026 remands across writ challenges contesting JAO-issued Sec. 148 notices vs Sec. 151A faceless mandate.",
+      "takeaway": "Verify SC deferral status before raising JAO notice challenges for pre-2026 years.",
+      "url": "https://taxguru.in/income-tax/sc-directs-high-courts-defer-judgments-jao-reassessment-powers.html"
+    },
+    {
+      "id": "c-sc-2",
+      "court": "SC",
+      "bench": "Supreme Court of India",
+      "date": "2026-12-05",
+      "outcome": "Assessee Favour",
+      "topic": "Refund & Interest",
+      "title": "Courts Can Award Compensation for Inordinate Delay in Refund Interest",
+      "parties": "Supreme Court (Kanhaiya Lal & Ors.)",
+      "secsOld": [
+        "139"
+      ],
+      "secsNew": [
+        "536"
+      ],
+      "holding": "Constitutional courts can grant compensation where the department causes inordinate, unjustified delay in paying statutory refund interest (old 244A / new 437).",
+      "facts": "Assessee suffered protracted delay despite clear appellate entitlement.",
+      "takeaway": "Strengthens leverage when refund interest is stalled.",
+      "url": "https://taxguru.in/income-tax/courts-award-compensation-inordinate-delay-income-tax-refund-interest.html"
+    },
+    {
+      "id": "c-sc-3",
+      "court": "SC",
+      "bench": "Supreme Court of India",
+      "date": "2026-12-03",
+      "outcome": "Assessee Favour",
+      "topic": "Search Approval",
+      "title": "SC Dismisses Revenue SLPs on Mechanical Sec. 153D Approvals",
+      "parties": "PCIT v. Assessees (SLP 57632/2026)",
+      "secsOld": [
+        "148"
+      ],
+      "secsNew": [
+        "280"
+      ],
+      "holding": "Refused to interfere with HC orders quashing search assessments backed by rubber-stamp approvals lacking independent application of mind.",
+      "facts": "Combined approvals signed without independent examination of seized material.",
+      "takeaway": "Non-application of mind in statutory sanctions remains fatal.",
+      "url": "https://taxguru.in/income-tax/supreme-court-dismisses-revenue-slps-mechanical-section-153d-approval-cases.html"
+    },
+    {
+      "id": "c-hc-1",
+      "court": "HC",
+      "bench": "Delhi High Court",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Appeals",
+      "title": "Appellate Authorities Can Entertain Fresh Claims Without Revised Return",
+      "parties": "Delhi High Court (Dec 2026)",
+      "secsOld": [
+        "139"
+      ],
+      "secsNew": [
+        "263"
+      ],
+      "holding": "While an AO cannot accept a fresh claim without a revised return (Goetze India), CIT(A) & ITAT retain power to admit bonafide legal claims on merits.",
+      "facts": "Revenue challenged fresh deduction claim raised during appeal.",
+      "takeaway": "Raise overlooked deductions before appellate forums with proof.",
+      "url": "https://taxguru.in/income-tax/appellate-authorities-entertain-fresh-tax-claims-without-revised-return-delhi-hc.html"
+    },
+    {
+      "id": "c-hc-2",
+      "court": "HC",
+      "bench": "Madras High Court",
+      "date": "2026-12-27",
+      "outcome": "Assessee Favour",
+      "topic": "Salary vs. Prof.",
+      "title": "Consultant Doctor's Fees Cannot Be Recharacterized as Salary",
+      "parties": "Madras HC (Dr. Mathew Cherian line)",
+      "secsOld": [
+        "194J"
+      ],
+      "secsNew": [
+        "393"
+      ],
+      "holding": "Independent fee-for-service hospital consultancy cannot be taxed as \"Salary\" (TDS 192) merely because administrative protocols apply.",
+      "facts": "AO treated consultant doctors as employees subject to Sec. 192 rather than 194J.",
+      "takeaway": "Key precedent distinguishing Sec. 393(1) Sl. 6(iii) from salary TDS Sec. 392.",
+      "url": "https://taxguru.in/income-tax/consultant-doctors-professional-income-cannot-taxed-salary-madras-high-court.html"
+    },
+    {
+      "id": "c-hc-3",
+      "court": "HC",
+      "bench": "Bombay High Court",
+      "date": "2026-12-26",
+      "outcome": "Assessee Favour",
+      "topic": "Reassessment",
+      "title": "Extended 10-Year Limitation Cannot Revive Time-Barred Years",
+      "parties": "Bombay High Court (Dec 2026)",
+      "secsOld": [
+        "148",
+        "148A"
+      ],
+      "secsNew": [
+        "280"
+      ],
+      "holding": "Amended extended reassessment period cannot resurrect years already time-barred under legacy Sec. 149.",
+      "facts": "Challenge to Sec. 148A(d) order and Sec. 148 notice.",
+      "takeaway": "Always test old Sec. 149 limitation first.",
+      "url": "https://taxguru.in/income-tax/extended-10-year-reassessment-limitation-cannot-revive-time-barred-cases-bombay-hc.html"
+    },
+    {
+      "id": "c-hc-4",
+      "court": "HC",
+      "bench": "Karnataka High Court",
+      "date": "2026-12-22",
+      "outcome": "Revenue Favour",
+      "topic": "Reassessment",
+      "title": "7-Day Notice Period u/s 148A(b) Includes Public Holidays",
+      "parties": "ITO v. Mallavaram Rajendran Reddy (WA 247/2026)",
+      "secsOld": [
+        "148A"
+      ],
+      "secsNew": [
+        "280"
+      ],
+      "holding": "Minimum 7 days under Sec. 148A(b) means calendar days, NOT seven working days; public holidays need not be excluded.",
+      "facts": "Notice allowed 22 Feb to 3 Mar incl. holidays; DB remanded other grounds.",
+      "takeaway": "Count calendar days strictly on show-cause replies.",
+      "url": "https://taxguru.in/income-tax/section-148a-day-period-includes-public-holidays-karnataka-high-court.html"
+    },
+    {
+      "id": "c-hc-5",
+      "court": "HC",
+      "bench": "Bombay High Court",
+      "date": "2026-12-11",
+      "outcome": "Assessee Favour",
+      "topic": "Reassessment",
+      "title": "Mandatory Faceless Reassessment Procedure Cannot Be Overridden",
+      "parties": "Bombay High Court (Dec 2026)",
+      "secsOld": [
+        "148"
+      ],
+      "secsNew": [
+        "280"
+      ],
+      "holding": "Statutory faceless procedure binds tax authorities; bypassing automated faceless allocation vitiates jurisdiction.",
+      "facts": "Challenge to non-faceless reassessment notice.",
+      "takeaway": "Monitor SC batch ruling alongside Bombay HC precedent.",
+      "url": "https://taxguru.in/income-tax/mandatory-faceless-reassessment-procedure-cannot-overridden-income-tax-authorities-bombay-hc.html"
+    },
+    {
+      "id": "c-itat-1",
+      "court": "ITAT",
+      "bench": "ITAT Ahmedabad",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Reassessment",
+      "title": "Belated Sec. 151 Sanction Renders Reassessment Void Ab Initio",
+      "parties": "Narendrakumar S. Patel v. ITO",
+      "secsOld": [
+        "148"
+      ],
+      "secsNew": [
+        "280"
+      ],
+      "holding": "Statutory approval granted after limitation expiry invalidates the notice and entire assessment from inception.",
+      "facts": "Timestamp check revealed belated approval.",
+      "takeaway": "Always verify approval DSC date & timestamp.",
+      "url": "https://taxguru.in/income-tax/belated-section-151-sanction-renders-reassessment-void-ab-initio-itat-ahmedabad.html"
+    },
+    {
+      "id": "c-itat-2",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-28",
+      "outcome": "Assessee Favour",
+      "topic": "Unexplained Income",
+      "title": "Sec. 69A Addition Solely on Third-Party Excel Sheet Deleted",
+      "parties": "Chander Jeet Pathak v. DCIT",
+      "secsOld": [
+        "10"
+      ],
+      "secsNew": [
+        "536"
+      ],
+      "holding": "Unverified third-party spreadsheet seized elsewhere cannot sustain an addition without independent corroboration.",
+      "facts": "No bank trail or cross-examination offered.",
+      "takeaway": "Challenge dumb-document additions lacking corroboration.",
+      "url": "https://taxguru.in/income-tax/section-69a-addition-based-party-excel-sheet-without-corroboration-deleted-itat-delhi.html"
+    },
+    {
+      "id": "c-itat-3",
+      "court": "ITAT",
+      "bench": "ITAT Chennai",
+      "date": "2026-12-26",
+      "outcome": "Assessee Favour",
+      "topic": "Co-op / 80P",
+      "title": "Co-operative Bank Deposit Interest Eligible u/s 80P(2)(d)",
+      "parties": "ITAT Chennai Bench",
+      "secsOld": [
+        "80C"
+      ],
+      "secsNew": [
+        "123"
+      ],
+      "holding": "Interest earned by a credit/co-op society on deposits with co-operative banks qualifies for deduction u/s 80P(2)(d) (new Sec. 149).",
+      "facts": "Disallowance reversed following coordinate precedents.",
+      "takeaway": "Strong precedent for co-operative societies.",
+      "url": "https://taxguru.in/income-tax/interest-deposits-operative-banks-eligible-section-80p-2-deduction-itat-chennai.html"
+    },
+    {
+      "id": "c-itat-4",
+      "court": "ITAT",
+      "bench": "ITAT Delhi",
+      "date": "2026-12-11",
+      "outcome": "Assessee Favour",
+      "topic": "Capital Gains",
+      "title": "Sec. 54F Relief Allowed Despite Non-Deposit in CGAS (2-Yr Purchase)",
+      "parties": "Nirmal Bhatti v. ITO",
+      "secsOld": [
+        "72"
+      ],
+      "secsNew": [
+        "72"
+      ],
+      "holding": "Exemption u/s 54F (new Sec. 86) cannot be denied solely for keeping funds in an ordinary bank account instead of CGAS if house is purchased within 2 years.",
+      "facts": "Sale ₹2.25 Cr; new property ₹1.60 Cr purchased within 2 yrs.",
+      "takeaway": "Substantive compliance upheld; still prefer CGAS to avoid disputes.",
+      "url": "https://taxguru.in/income-tax/section-54f-relief-allowed-cgas-non-deposit-house-purchased-years-itat-delhi.html"
+    }
+  ]
+}
