@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "contentHash": "9a596ea8c04bba0f",
-  "lastSyncedAt": "2026-12-29T15:06:11.058Z",
-  "totalUpdates": 69,
+  "contentHash": "5506df9b72bcb9b7",
+  "lastSyncedAt": "2026-12-29T23:43:27.075Z",
+  "totalUpdates": 71,
   "totalCases": 80,
   "sources": [
     {
@@ -10,21 +10,21 @@
       "ok": true,
       "status": "OK (75 items)",
       "addedUpdates": 0,
-      "addedCases": 62
+      "addedCases": 14
     },
     {
       "name": "Google News — CBDT Notifications & Circulars",
       "ok": true,
       "status": "OK (100 items)",
-      "addedUpdates": 7,
-      "addedCases": 14
+      "addedUpdates": 2,
+      "addedCases": 13
     },
     {
       "name": "Google News — SC / HC / ITAT Judgments",
       "ok": true,
       "status": "OK (100 items)",
       "addedUpdates": 0,
-      "addedCases": 13
+      "addedCases": 15
     },
     {
       "name": "CBDT Official Circulars RSS (best-effort)",
@@ -382,6 +382,24 @@
       "autoSynced": true
     },
     {
+      "id": "ru-b6156a9922",
+      "date": "2026-12-05",
+      "ref": "Via TaxCorp AI",
+      "gazette": "TaxCorp AI",
+      "cat": "notification",
+      "act": "1961",
+      "title": "CBDT clarifies DTAA residence verification for AY 2026-27 and earlier years under repealed Income-tax Act, 1961 - TaxCorp AI",
+      "eff": "Per official notification/circular",
+      "sum": "CBDT clarifies DTAA residence verification for AY 2026-27 and earlier years under repealed Income-tax Act, 1961 - TaxCorp AI",
+      "detail": "Live regulatory update fetched from TaxCorp AI. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSTltTC1FeTBtZGRHS2xyeHZzamJDd1l0RVRldmNzTnBpNGZteXRkUHhPSTM1OElTNXN1TU1kb3FaMXBZRmUyZFlTYURSWE1TOHBwUk5IZ3BxOFFhNmtvam55VGpkM0ZFLUl4eVNFOVBpbTR5bVNILUI2UjRiWWF3NU1paTczTDR6NS02R0dsWF9kMHJ4c0ozOUlPVmp2MGlWbGs4Y2EtTjY?oc=5",
+      "source": "TaxCorp AI",
+      "autoSynced": true
+    },
+    {
       "id": "n162",
       "date": "2026-12-04",
       "ref": "Notification No. 162/2026",
@@ -539,6 +557,24 @@
       "forms": [],
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdHZKb2FFYU9FZnYzOWRTTk9DZDlQSGpqMHFmZWdKaW9yYjhzd0prMUhCcXNwTHlBbWRYbXRIbWpHSERqaDUxa0ozTlowVkNBaldyN0xlT0ZjeGRYZERabW04MDgzelJqUVcwdWNKR2FId0k5TmNmalFZc1VKY3RhYkdnZ0Vqd3lyNHlQSDN4aHp4MEVNZlJzMlNOck94dGVOSktyeGVkUHhoZDVzTE9UaFRWem9tejZDSF9SZThncVdEUVQ1d3Uzel9JdXhueTVfbkRfRi03TmdqN3p2STN3OG1OUnVrcXFDUUh3atIB8gFBVV95cUxNUWtnTnNqV1Rsdm5INy1WeXB2Mk9xM1lWcTZvQWwyTlFnaUliSGRGQy12SjVhYkZRRXo3akdsTFVCbVd2RmJQRVhlVjl2WnptdFVQdTkyQ3BIZU8zVXhDcm9vaEZWLWxKMXZHZmFvRjZreWFnMWR0ZTBMMEtJd1FsR1lvaERtNDgyUmV5THlqdTdSaEpORnBOMElsaUZHbWZVbVBDZXRBYU9UREthRjJTR0tkZHJoQl9aaEl4TTV5U0tocEkxc2pyYkhmN0tkLTUzWEFhcW5vTVV4QnFwNUFkcWZRd3pmM0ZjUW4tbzVxWFBSdw?oc=5",
       "source": "Livemint",
+      "autoSynced": true
+    },
+    {
+      "id": "ru-4711990468",
+      "date": "2026-12-03",
+      "ref": "Via TaxCorp AI",
+      "gazette": "TaxCorp AI",
+      "cat": "notification",
+      "act": "2025",
+      "title": "TDS Exemption on Business Trust Dividends: Analysing CBDT Notification 157/2026 for Practitioners - TaxCorp AI",
+      "eff": "Per official notification/circular",
+      "sum": "TDS Exemption on Business Trust Dividends: Analysing CBDT Notification 157/2026 for Practitioners - TaxCorp AI",
+      "detail": "Live regulatory update fetched from TaxCorp AI. Verify text against official PDF on incometaxindia.gov.in.",
+      "pts": [],
+      "secs": [],
+      "forms": [],
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMUdXUmEzTWlBM2ZoYURqSHZXd1d2LVItd3AyVWxLT0l1YWxadWNDdDRvTUdvQlY2TGxOQkNtTjlTZ1FOQzl6aThWVTVZTWd5VllmUkR3M0dHaTg1QzRtV3I1bTFtdFh5TWNHOUZiSlpibjZwUWFmeFh6OWVwZUFoWS1LT1piMFB3QjJRclZEdnJ0Q2haUFoxdnhYSE41bWVkaUlCZW0zS0xUMmM?oc=5",
+      "source": "TaxCorp AI",
       "autoSynced": true
     },
     {
